@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="468" viewBox="0 0 666 468" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline points="149.3,220 149.3,175 333.0,175 333.0,144" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="472.30000000000007,220 472.30000000000007,175 333.0,175 333.0,144" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="333.0,130 324.0,146 342.0,146" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="228.5" y="40" width="209.0" height="90" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="228.5" y1="70" x2="437.5" y2="70" stroke="#000" stroke-width="1.5"/>
+<line x1="228.5" y1="82" x2="437.5" y2="82" stroke="#000" stroke-width="1.5"/>
+<text x="333.0" y="60" text-anchor="middle" font-weight="bold" font-size="14" font-style="italic">FormaGeometrica</text>
+<text x="333.0" y="34" text-anchor="middle" font-size="11">«abstract»</text>
+<text x="238.5" y="100" font-size="12" font-style="italic">+ calcularArea(): double</text>
+<text x="238.5" y="118" font-size="12">+ exibirResultado(): void</text>
+<rect x="30.0" y="220" width="238.60000000000002" height="144" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="250" x2="268.6" y2="250" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="280" x2="268.6" y2="280" stroke="#000" stroke-width="1.5"/>
+<text x="149.3" y="240" text-anchor="middle" font-weight="bold" font-size="14">Circulo</text>
+<text x="40.0" y="268" font-size="12">- raio: double</text>
+<text x="40.0" y="298" font-size="12">+ Circulo(raio: double)</text>
+<text x="40.0" y="316" font-size="12">+ getRaio(): double</text>
+<text x="40.0" y="334" font-size="12">+ setRaio(raio: double): void</text>
+<text x="40.0" y="352" font-size="12">+ calcularArea(): double</text>
+<rect x="308.6" y="220" width="327.40000000000003" height="198" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="308.6" y1="250" x2="636.0" y2="250" stroke="#000" stroke-width="1.5"/>
+<line x1="308.6" y1="298" x2="636.0" y2="298" stroke="#000" stroke-width="1.5"/>
+<text x="472.30000000000007" y="240" text-anchor="middle" font-weight="bold" font-size="14">Retangulo</text>
+<text x="318.6" y="268" font-size="12">- base: double</text>
+<text x="318.6" y="286" font-size="12">- altura: double</text>
+<text x="318.6" y="316" font-size="12">+ Retangulo(base: double, altura: double)</text>
+<text x="318.6" y="334" font-size="12">+ getBase(): double</text>
+<text x="318.6" y="352" font-size="12">+ setBase(base: double): void</text>
+<text x="318.6" y="370" font-size="12">+ getAltura(): double</text>
+<text x="318.6" y="388" font-size="12">+ setAltura(altura: double): void</text>
+<text x="318.6" y="406" font-size="12">+ calcularArea(): double</text>
+<text x="30" y="440" font-size="11">Visibilidade: + público | - privado | # protegido. Seta com triângulo vazado = herança (extends).</text>
+</svg>
