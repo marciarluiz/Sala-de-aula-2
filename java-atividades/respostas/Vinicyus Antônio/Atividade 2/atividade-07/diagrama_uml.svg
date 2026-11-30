@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1132" height="550" viewBox="0 0 1132 550" font-family="Consolas, Menlo, monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="tri" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L15,7 L1,13 Z" fill="#fff" stroke="#222" stroke-width="1.5"/></marker></defs>
+<polyline points="285.6,350.0 285.6,305.0 566.2,305.0 566.2,260.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<polyline points="846.8,350.0 846.8,305.0 566.2,305.0 566.2,260.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<rect x="319.0" y="30.0" width="494.4" height="230.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="566.2" y="52.0" text-anchor="middle" font-weight="bold" font-size="14">MaterialBiblioteca</text>
+<line x1="319.0" y1="64.0" x2="813.4" y2="64.0" stroke="#222"/>
+<text x="329.0" y="79.0">- titulo: String</text>
+<text x="329.0" y="99.0">- anoPublicacao: int</text>
+<line x1="319.0" y1="112.0" x2="813.4" y2="112.0" stroke="#222"/>
+<text x="329.0" y="127.0">+ MaterialBiblioteca(titulo: String, anoPublicacao: int)</text>
+<text x="329.0" y="147.0">+ getTitulo(): String</text>
+<text x="329.0" y="167.0">+ setTitulo(titulo: String): void</text>
+<text x="329.0" y="187.0">+ getAnoPublicacao(): int</text>
+<text x="329.0" y="207.0">+ setAnoPublicacao(anoPublicacao: int): void</text>
+<text x="329.0" y="227.0">+ calcularPrazoEmprestimo(): int</text>
+<text x="329.0" y="247.0">+ exibirInformacoes(): void</text>
+<rect x="30.0" y="350.0" width="511.2" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="285.6" y="372.0" text-anchor="middle" font-weight="bold" font-size="14">Livro</text>
+<line x1="30.0" y1="384.0" x2="541.2" y2="384.0" stroke="#222"/>
+<text x="40.0" y="399.0">- autor: String</text>
+<line x1="30.0" y1="412.0" x2="541.2" y2="412.0" stroke="#222"/>
+<text x="40.0" y="427.0">+ Livro(titulo: String, anoPublicacao: int, autor: String)</text>
+<text x="40.0" y="447.0">+ getAutor(): String</text>
+<text x="40.0" y="467.0">+ setAutor(autor: String): void</text>
+<text x="40.0" y="487.0">+ calcularPrazoEmprestimo(): int</text>
+<text x="40.0" y="507.0">+ exibirInformacoes(): void</text>
+<rect x="591.2" y="350.0" width="511.2" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="846.8" y="372.0" text-anchor="middle" font-weight="bold" font-size="14">Revista</text>
+<line x1="591.2" y1="384.0" x2="1102.4" y2="384.0" stroke="#222"/>
+<text x="601.2" y="399.0">- edicao: int</text>
+<line x1="591.2" y1="412.0" x2="1102.4" y2="412.0" stroke="#222"/>
+<text x="601.2" y="427.0">+ Revista(titulo: String, anoPublicacao: int, edicao: int)</text>
+<text x="601.2" y="447.0">+ getEdicao(): int</text>
+<text x="601.2" y="467.0">+ setEdicao(edicao: int): void</text>
+<text x="601.2" y="487.0">+ calcularPrazoEmprestimo(): int</text>
+<text x="601.2" y="507.0">+ exibirInformacoes(): void</text>
+</svg>

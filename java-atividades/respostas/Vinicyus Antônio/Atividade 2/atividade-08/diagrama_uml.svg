@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="998" height="490" viewBox="0 0 998 490" font-family="Consolas, Menlo, monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="tri" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L15,7 L1,13 Z" fill="#fff" stroke="#222" stroke-width="1.5"/></marker></defs>
+<polyline points="239.4,290.0 239.4,245.0 499.0,245.0 499.0,200.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<polyline points="733.4,290.0 733.4,245.0 499.0,245.0 499.0,200.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<rect x="356.8" y="30.0" width="284.4" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="499.0" y="52.0" text-anchor="middle" font-weight="bold" font-size="14">Pagamento</text>
+<line x1="356.8" y1="64.0" x2="641.2" y2="64.0" stroke="#222"/>
+<text x="366.8" y="79.0">- valor: double</text>
+<line x1="356.8" y1="92.0" x2="641.2" y2="92.0" stroke="#222"/>
+<text x="366.8" y="107.0">+ Pagamento(valor: double)</text>
+<text x="366.8" y="127.0">+ getValor(): double</text>
+<text x="366.8" y="147.0">+ setValor(valor: double): void</text>
+<text x="366.8" y="167.0">+ processarPagamento(): void</text>
+<text x="366.8" y="187.0">+ comprovante(): void</text>
+<rect x="30.0" y="290.0" width="418.8" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="239.4" y="312.0" text-anchor="middle" font-weight="bold" font-size="14">PagamentoPix</text>
+<line x1="30.0" y1="324.0" x2="448.8" y2="324.0" stroke="#222"/>
+<text x="40.0" y="339.0">- chavePix: String</text>
+<line x1="30.0" y1="352.0" x2="448.8" y2="352.0" stroke="#222"/>
+<text x="40.0" y="367.0">+ PagamentoPix(valor: double, chavePix: String)</text>
+<text x="40.0" y="387.0">+ getChavePix(): String</text>
+<text x="40.0" y="407.0">+ setChavePix(chavePix: String): void</text>
+<text x="40.0" y="427.0">+ processarPagamento(): void</text>
+<text x="40.0" y="447.0">+ comprovante(): void</text>
+<rect x="498.8" y="290.0" width="469.2" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="733.4" y="312.0" text-anchor="middle" font-weight="bold" font-size="14">PagamentoCartao</text>
+<line x1="498.8" y1="324.0" x2="968.0" y2="324.0" stroke="#222"/>
+<text x="508.8" y="339.0">- numeroParcelas: int</text>
+<line x1="498.8" y1="352.0" x2="968.0" y2="352.0" stroke="#222"/>
+<text x="508.8" y="367.0">+ PagamentoCartao(valor: double, numeroParcelas: int)</text>
+<text x="508.8" y="387.0">+ getNumeroParcelas(): int</text>
+<text x="508.8" y="407.0">+ setNumeroParcelas(numeroParcelas: int): void</text>
+<text x="508.8" y="427.0">+ processarPagamento(): void</text>
+<text x="508.8" y="447.0">+ comprovante(): void</text>
+</svg>
