@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="956" height="550" viewBox="0 0 956 550" font-family="Consolas, Menlo, monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="tri" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L15,7 L1,13 Z" fill="#fff" stroke="#222" stroke-width="1.5"/></marker></defs>
+<polyline points="252.0,350.0 252.0,305.0 478.0,305.0 478.0,260.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<polyline points="725.0,350.0 725.0,305.0 478.0,305.0 478.0,260.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<rect x="323.2" y="30.0" width="309.6" height="230.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="478.0" y="52.0" text-anchor="middle" font-weight="bold" font-size="14">Animal</text>
+<line x1="323.2" y1="64.0" x2="632.8" y2="64.0" stroke="#222"/>
+<text x="333.2" y="79.0">- nome: String</text>
+<text x="333.2" y="99.0">- idade: int</text>
+<line x1="323.2" y1="112.0" x2="632.8" y2="112.0" stroke="#222"/>
+<text x="333.2" y="127.0">+ Animal(nome: String, idade: int)</text>
+<text x="333.2" y="147.0">+ getNome(): String</text>
+<text x="333.2" y="167.0">+ setNome(nome: String): void</text>
+<text x="333.2" y="187.0">+ getIdade(): int</text>
+<text x="333.2" y="207.0">+ setIdade(idade: int): void</text>
+<text x="333.2" y="227.0">+ emitirSom(): void</text>
+<text x="333.2" y="247.0">+ exibirDados(): void</text>
+<rect x="30.0" y="350.0" width="444.0" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="252.0" y="372.0" text-anchor="middle" font-weight="bold" font-size="14">Cachorro</text>
+<line x1="30.0" y1="384.0" x2="474.0" y2="384.0" stroke="#222"/>
+<text x="40.0" y="399.0">- raca: String</text>
+<line x1="30.0" y1="412.0" x2="474.0" y2="412.0" stroke="#222"/>
+<text x="40.0" y="427.0">+ Cachorro(nome: String, idade: int, raca: String)</text>
+<text x="40.0" y="447.0">+ getRaca(): String</text>
+<text x="40.0" y="467.0">+ setRaca(raca: String): void</text>
+<text x="40.0" y="487.0">+ emitirSom(): void</text>
+<text x="40.0" y="507.0">+ exibirDados(): void</text>
+<rect x="524.0" y="350.0" width="402.0" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="725.0" y="372.0" text-anchor="middle" font-weight="bold" font-size="14">Gato</text>
+<line x1="524.0" y1="384.0" x2="926.0" y2="384.0" stroke="#222"/>
+<text x="534.0" y="399.0">- cor: String</text>
+<line x1="524.0" y1="412.0" x2="926.0" y2="412.0" stroke="#222"/>
+<text x="534.0" y="427.0">+ Gato(nome: String, idade: int, cor: String)</text>
+<text x="534.0" y="447.0">+ getCor(): String</text>
+<text x="534.0" y="467.0">+ setCor(cor: String): void</text>
+<text x="534.0" y="487.0">+ emitirSom(): void</text>
+<text x="534.0" y="507.0">+ exibirDados(): void</text>
+</svg>
