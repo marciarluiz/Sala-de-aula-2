@@ -1,0 +1,13 @@
+@startuml
+abstract class FormaGeometrica { {abstract} +calcularArea() : double
++exibirResultado() : void }
+class Circulo { -raio : double
++calcularArea() : double 
++Circulo(raio: double)}
+class Retangulo { -base : double
+-altura : double
++calcularArea() : double 
++Retangulo(base: double, altura: double)}
+Circulo --|> FormaGeometrica
+Retangulo --|> FormaGeometrica
+@enduml
