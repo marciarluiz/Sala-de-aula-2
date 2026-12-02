@@ -1,0 +1,15 @@
+@startuml
+class Produto { -nome : String
+-preco : double
++calcularDesconto() : double
++exibirProduto() : void 
++Produto(nome: String, preco: double)}
+class ProdutoEletronico { -garantiaMeses : int
++calcularDesconto() : double 
++ProdutoEletronico(nome: String, preco: double, garantiaMeses: int)}
+class ProdutoAlimenticio { -dataValidade : String
++calcularDesconto() : double 
++ProdutoAlimenticio(nome: String, preco: double, dataValidade: String)}
+ProdutoEletronico --|> Produto
+ProdutoAlimenticio --|> Produto
+@enduml
