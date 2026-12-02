@@ -1,0 +1,17 @@
+@startuml
+class Transporte { -modelo : String
+-capacidadePassageiros : int
++mover() : void
++exibirInformacoes() : void 
++Transporte(modelo: String, capacidadePassageiros: int)}
+class Onibus { -tarifa : double
++mover() : void
++exibirInformacoes() : void 
++Onibus(modelo: String, capacidadePassageiros: int, tarifa: double)}
+class Bicicleta { -tipo : String
++mover() : void
++exibirInformacoes() : void 
++Bicicleta(modelo: String, capacidadePassageiros: int, tipo: String)}
+Onibus --|> Transporte
+Bicicleta --|> Transporte
+@enduml

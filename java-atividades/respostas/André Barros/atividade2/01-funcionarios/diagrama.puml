@@ -1,0 +1,15 @@
+@startuml
+class Funcionario { -nome : String
+-salario : double
++calcularSalario() : double
++exibirDados() : void 
++Funcionario(nome: String, salario: double)}
+class Gerente { -bonus : double
++calcularSalario() : double 
++Gerente(nome: String, salario: double, bonus: double)}
+class Vendedor { -comissao : double
++calcularSalario() : double 
++Vendedor(nome: String, salario: double, comissao: double)}
+Gerente --|> Funcionario
+Vendedor --|> Funcionario
+@enduml

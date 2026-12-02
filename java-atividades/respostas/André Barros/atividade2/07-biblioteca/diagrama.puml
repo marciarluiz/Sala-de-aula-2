@@ -1,0 +1,15 @@
+@startuml
+class MaterialBiblioteca { -titulo : String
+-anoPublicacao : int
++exibirInformacoes() : void
++calcularPrazoEmprestimo() : int 
++MaterialBiblioteca(titulo: String, anoPublicacao: int)}
+class Livro { -autor : String
++calcularPrazoEmprestimo() : int 
++Livro(titulo: String, anoPublicacao: int, autor: String)}
+class Revista { -edicao : int
++calcularPrazoEmprestimo() : int 
++Revista(titulo: String, anoPublicacao: int, edicao: int)}
+Livro --|> MaterialBiblioteca
+Revista --|> MaterialBiblioteca
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+class Veiculo { -marca : String
+-modelo : String
+-ano : int
++ligar() : void
++exibirInformacoes() : void 
++Veiculo(marca: String, modelo: String, ano: int)}
+class Carro { -numeroPortas : int
++ligar() : void
++exibirInformacoes() : void 
++Carro(marca: String, modelo: String, ano: int, numeroPortas: int)}
+class Moto { -cilindradas : int
++ligar() : void
++exibirInformacoes() : void 
++Moto(marca: String, modelo: String, ano: int, cilindradas: int)}
+Carro --|> Veiculo
+Moto --|> Veiculo
+@enduml

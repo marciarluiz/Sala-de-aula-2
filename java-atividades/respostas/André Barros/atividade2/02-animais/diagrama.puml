@@ -1,0 +1,17 @@
+@startuml
+class Animal { -nome : String
+-idade : int
++emitirSom() : void
++exibirDados() : void 
++Animal(nome: String, idade: int)}
+class Cachorro { -raca : String
++emitirSom() : void
++exibirDados() : void 
++Cachorro(nome: String, idade: int, raca: String)}
+class Gato { -cor : String
++emitirSom() : void
++exibirDados() : void 
++Gato(nome: String, idade: int, cor: String)}
+Cachorro --|> Animal
+Gato --|> Animal
+@enduml
