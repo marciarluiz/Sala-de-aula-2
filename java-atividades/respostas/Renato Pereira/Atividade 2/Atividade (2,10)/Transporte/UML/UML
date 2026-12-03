@@ -1,0 +1,29 @@
+
+@startuml
+
+class Transporte {
+    -modelo: String
+    -capacidadePassageiros: int
+    +Transporte(modelo, capacidadePassageiros)
+    +move(): void
+    +exibirInformacoes(): void
+}
+
+class Onibus {
+    -tarifa: double
+    +Onibus(modelo, capacidadePassageiros, tarifa)
+    +move(): void
+    +exibirInformacoes(): void
+}
+
+class Bicicleta {
+    -tipo: String
+    +Bicicleta(modelo, capacidadePassageiros, tipo)
+    +move(): void
+    +exibirInformacoes(): void
+}
+
+Transporte <|-- Onibus
+Transporte <|-- Bicicleta
+
+@enduml
