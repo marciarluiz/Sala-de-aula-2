@@ -1,0 +1,24 @@
+@startuml
+' Sistema Bancário
+
+    class ContaBancaria {
+        -String titular
+        -double saldo
+        +ContaBancaria(String titular, double saldo)
+        +depositar(double valor) void
+        +sacar(double valor) void
+        +exibirSaldo() void
+    }
+    class ContaCorrente {
+        -double taxaSaque
+        +ContaCorrente(String titular, double saldo, double taxaSaque)
+        +sacar(double valor) void
+    }
+    class ContaPoupanca {
+        -double taxaRendimento
+        +ContaPoupanca(String titular, double saldo, double taxaRendimento)
+        +sacar(double valor) void
+    }
+    ContaCorrente <|-- ContaBancaria
+    ContaPoupanca <|-- ContaBancaria
+@enduml

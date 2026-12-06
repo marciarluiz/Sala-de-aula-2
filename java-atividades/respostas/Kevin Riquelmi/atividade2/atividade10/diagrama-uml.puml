@@ -1,0 +1,25 @@
+@startuml
+' Sistema de Transporte
+
+    class Transporte {
+        -String modelo
+        -int capacidadePassageiros
+        +Transporte(String modelo, int capacidadePassageiros)
+        +mover() void
+        +exibirInformacoes() void
+    }
+    class Onibus {
+        -double tarifa
+        +Onibus(String modelo, int capacidadePassageiros, double tarifa)
+        +mover() void
+        +exibirInformacoes() void
+    }
+    class Bicicleta {
+        -String tipo
+        +Bicicleta(String modelo, int capacidadePassageiros, String tipo)
+        +mover() void
+        +exibirInformacoes() void
+    }
+    Onibus <|-- Transporte
+    Bicicleta <|-- Transporte
+@enduml

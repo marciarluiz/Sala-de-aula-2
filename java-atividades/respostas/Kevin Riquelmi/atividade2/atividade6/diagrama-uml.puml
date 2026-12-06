@@ -1,0 +1,24 @@
+@startuml
+' Sistema de Formas Geométricas
+
+    class FormaGeometrica {
+        <<abstract>>
+        +calcularArea() double*
+        +exibirResultado() void
+    }
+    class Circulo {
+        -double raio
+        +Circulo(double raio)
+        +calcularArea() double
+        +exibirResultado() void
+    }
+    class Retangulo {
+        -double base
+        -double altura
+        +Retangulo(double base, double altura)
+        +calcularArea() double
+        +exibirResultado() void
+    }
+    Circulo <|-- FormaGeometrica
+    Retangulo <|-- FormaGeometrica
+@enduml
