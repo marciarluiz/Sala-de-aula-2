@@ -1,0 +1,25 @@
+@startuml
+' Sistema de Biblioteca
+
+    class MaterialBiblioteca {
+        -String titulo
+        -int anoPublicacao
+        +MaterialBiblioteca(String titulo, int anoPublicacao)
+        +calcularPrazoEmprestimo() int
+        +exibirInformacoes() void
+    }
+    class Livro {
+        -String autor
+        +Livro(String titulo, int anoPublicacao, String autor)
+        +calcularPrazoEmprestimo() int
+        +exibirInformacoes() void
+    }
+    class Revista {
+        -int edicao
+        +Revista(String titulo, int anoPublicacao, int edicao)
+        +calcularPrazoEmprestimo() int
+        +exibirInformacoes() void
+    }
+    Livro <|-- MaterialBiblioteca
+    Revista <|-- MaterialBiblioteca
+@enduml

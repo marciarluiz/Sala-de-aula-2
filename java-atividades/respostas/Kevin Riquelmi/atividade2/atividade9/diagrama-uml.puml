@@ -1,0 +1,24 @@
+@startuml
+' Sistema de Dispositivos Eletrônicos
+
+    class Dispositivo {
+        -String marca
+        -boolean ligado
+        +Dispositivo(String marca)
+        +ligar() void
+        +desligar() void
+        +exibirEstado() void
+    }
+    class Televisao {
+        -int canal
+        +Televisao(String marca, int canal)
+        +ligar() void
+    }
+    class Computador {
+        -String sistemaOperacional
+        +Computador(String marca, String sistemaOperacional)
+        +ligar() void
+    }
+    Televisao <|-- Dispositivo
+    Computador <|-- Dispositivo
+@enduml

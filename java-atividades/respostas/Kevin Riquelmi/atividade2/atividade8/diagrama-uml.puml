@@ -1,0 +1,24 @@
+@startuml
+' Sistema de Pagamentos
+
+    class Pagamento {
+        -double valor
+        +Pagamento(double valor)
+        +processarPagamento() void
+        +exibirComprovante() void
+    }
+    class PagamentoPix {
+        -String chavePix
+        +PagamentoPix(double valor, String chavePix)
+        +processarPagamento() void
+        +exibirComprovante() void
+    }
+    class PagamentoCartao {
+        -int numeroParcelas
+        +PagamentoCartao(double valor, int numeroParcelas)
+        +processarPagamento() void
+        +exibirComprovante() void
+    }
+    PagamentoPix <|-- Pagamento
+    PagamentoCartao <|-- Pagamento
+@enduml
