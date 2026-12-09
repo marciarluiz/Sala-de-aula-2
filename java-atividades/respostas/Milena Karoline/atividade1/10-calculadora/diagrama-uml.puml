@@ -1,0 +1,41 @@
+@startuml
+class Calculadora {
+  + Calculadora()
+  + somar(a : double, b : double) : double
+  + subtrair(a : double, b : double) : double
+  + multiplicar(a : double, b : double) : double
+  + dividir(a : double, b : double) : Resultado
+  + calcular(operacao : Operacao) : Resultado
+}
+
+class Operacao {
+  - tipo : String
+  - operando1 : double
+  - operando2 : double
+  + Operacao(tipo : String, operando1 : double, operando2 : double)
+  + getTipo() : String
+  + setTipo(tipo : String) : void
+  + getOperando1() : double
+  + setOperando1(operando1 : double) : void
+  + getOperando2() : double
+  + setOperando2(operando2 : double) : void
+  + descricao() : String
+  + toString() : String
+}
+
+class Resultado {
+  - valor : double
+  - sucesso : boolean
+  - mensagem : String
+  + Resultado(valor : double)
+  + Resultado(mensagem : String)
+  + getValor() : double
+  + isSucesso() : boolean
+  + getMensagem() : String
+  + mostrarResultado() : void
+  + toString() : String
+}
+
+Calculadora "1" --> "1..*" Operacao : calcula
+Calculadora "1" --> "1..*" Resultado : produz
+@enduml

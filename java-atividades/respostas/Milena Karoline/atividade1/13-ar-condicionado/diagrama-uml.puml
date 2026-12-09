@@ -1,0 +1,49 @@
+@startuml
+class ArCondicionado {
+  - marca : String
+  - temperatura : int
+  - ligado : boolean
+  + ArCondicionado(marca : String, temperatura : int)
+  + getMarca() : String
+  + setMarca(marca : String) : void
+  + getTemperatura() : int
+  + setTemperatura(temperatura : int) : void
+  + isLigado() : boolean
+  + ligar() : void
+  + desligar() : void
+  + aumentarTemperatura() : void
+  + diminuirTemperatura() : void
+  + mostrarEstado() : void
+  + toString() : String
+}
+
+class ControleRemoto {
+  - modelo : String
+  - arCondicionado : ArCondicionado
+  + ControleRemoto(modelo : String, arCondicionado : ArCondicionado)
+  + getModelo() : String
+  + setModelo(modelo : String) : void
+  + getArCondicionado() : ArCondicionado
+  + setArCondicionado(arCondicionado : ArCondicionado) : void
+  + ligar() : void
+  + desligar() : void
+  + aumentarTemperatura() : void
+  + diminuirTemperatura() : void
+  + toString() : String
+}
+
+class Ambiente {
+  - nome : String
+  - arCondicionado : ArCondicionado
+  + Ambiente(nome : String, arCondicionado : ArCondicionado)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getArCondicionado() : ArCondicionado
+  + setArCondicionado(arCondicionado : ArCondicionado) : void
+  + mostrarAmbiente() : void
+  + toString() : String
+}
+
+ControleRemoto "1" --> "1" ArCondicionado : controla
+Ambiente "1" --> "1" ArCondicionado : possui
+@enduml

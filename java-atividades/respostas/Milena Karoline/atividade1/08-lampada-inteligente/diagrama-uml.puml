@@ -1,0 +1,48 @@
+@startuml
+class Lampada {
+  - cor : String
+  - potencia : int
+  - ligada : boolean
+  + Lampada(cor : String, potencia : int)
+  + Lampada(cor : String, potencia : int, ligada : boolean)
+  + getCor() : String
+  + setCor(cor : String) : void
+  + getPotencia() : int
+  + setPotencia(potencia : int) : void
+  + isLigada() : boolean
+  + setLigada(ligada : boolean) : void
+  + ligar() : void
+  + desligar() : void
+  + mostrarEstado() : void
+  + toString() : String
+}
+
+class Interruptor {
+  - numero : int
+  - lampada : Lampada
+  + Interruptor(numero : int, lampada : Lampada)
+  + getNumero() : int
+  + setNumero(numero : int) : void
+  + getLampada() : Lampada
+  + setLampada(lampada : Lampada) : void
+  + ligarLampada() : void
+  + desligarLampada() : void
+  + alternar() : void
+  + toString() : String
+}
+
+class Comodo {
+  - nome : String
+  - lampadas : List<Lampada>
+  + Comodo(nome : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getLampadas() : List<Lampada>
+  + adicionarLampada(lampada : Lampada) : void
+  + mostrarComodo() : void
+  + toString() : String
+}
+
+Interruptor "1" --> "1" Lampada : controla
+Comodo "1" *-- "1..*" Lampada : contem
+@enduml

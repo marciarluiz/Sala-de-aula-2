@@ -1,0 +1,37 @@
+@startuml
+class Pessoa {
+  - nome : String
+  - cpf : String
+  + Pessoa(nome : String, cpf : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getCpf() : String
+  + setCpf(cpf : String) : void
+  + apresentar() : void
+}
+
+class Professor {
+  - disciplina : String
+  - salario : double
+  + Professor(nome : String, cpf : String, disciplina : String, salario : double)
+  + getDisciplina() : String
+  + setDisciplina(disciplina : String) : void
+  + getSalario() : double
+  + setSalario(salario : double) : void
+  + apresentar() : void
+}
+
+class Aluno {
+  - matricula : int
+  - curso : String
+  + Aluno(nome : String, cpf : String, matricula : int, curso : String)
+  + getMatricula() : int
+  + setMatricula(matricula : int) : void
+  + getCurso() : String
+  + setCurso(curso : String) : void
+  + apresentar() : void
+}
+
+Pessoa <|-- Professor
+Pessoa <|-- Aluno
+@enduml

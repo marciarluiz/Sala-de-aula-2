@@ -1,0 +1,31 @@
+@startuml
+class MaterialBiblioteca {
+    - titulo : String
+    - anoPublicacao : int
+    + MaterialBiblioteca(String titulo, int anoPublicacao)
+    + getTitulo() : String
+    + setTitulo(String titulo) : void
+    + getAnoPublicacao() : int
+    + setAnoPublicacao(int anoPublicacao) : void
+    + calcularPrazoEmprestimo() : int
+    + exibirInformacoes() : void
+}
+class Livro {
+    - autor : String
+    + Livro(String titulo, int anoPublicacao, String autor)
+    + getAutor() : String
+    + setAutor(String autor) : void
+    + calcularPrazoEmprestimo() : int
+    + exibirInformacoes() : void
+}
+class Revista {
+    - edicao : int
+    + Revista(String titulo, int anoPublicacao, int edicao)
+    + getEdicao() : int
+    + setEdicao(int edicao) : void
+    + calcularPrazoEmprestimo() : int
+    + exibirInformacoes() : void
+}
+MaterialBiblioteca <|-- Livro
+MaterialBiblioteca <|-- Revista
+@enduml

@@ -1,0 +1,40 @@
+@startuml
+class Aluno {
+  - nome : String
+  - matricula : int
+  + Aluno(nome : String, matricula : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getMatricula() : int
+  + setMatricula(matricula : int) : void
+  + estudar() : void
+}
+
+class Curso {
+  - nome : String
+  - cargaHoraria : int
+  + Curso(nome : String, cargaHoraria : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getCargaHoraria() : int
+  + setCargaHoraria(cargaHoraria : int) : void
+  + exibir() : void
+}
+
+class Matricula {
+  - numero : int
+  - aluno : Aluno
+  - curso : Curso
+  + Matricula(numero : int, aluno : Aluno, curso : Curso)
+  + getNumero() : int
+  + setNumero(numero : int) : void
+  + getAluno() : Aluno
+  + setAluno(aluno : Aluno) : void
+  + getCurso() : Curso
+  + setCurso(curso : Curso) : void
+  + confirmar() : void
+}
+
+Matricula "1" --> "1" Aluno : refere-se a
+Matricula "1" --> "1" Curso : refere-se a
+@enduml

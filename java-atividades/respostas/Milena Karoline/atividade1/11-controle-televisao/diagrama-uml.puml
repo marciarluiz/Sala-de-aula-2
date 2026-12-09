@@ -1,0 +1,49 @@
+@startuml
+class Televisao {
+  - marca : String
+  - volume : int
+  - canal : int
+  + Televisao(marca : String, volume : int, canal : int)
+  + getMarca() : String
+  + setMarca(marca : String) : void
+  + getVolume() : int
+  + setVolume(volume : int) : void
+  + getCanal() : int
+  + setCanal(canal : int) : void
+  + aumentarVolume() : void
+  + diminuirVolume() : void
+  + mudarCanal(novoCanal : int) : void
+  + mostrarEstado() : void
+  + toString() : String
+}
+
+class ControleRemoto {
+  - modelo : String
+  - televisao : Televisao
+  + ControleRemoto(modelo : String, televisao : Televisao)
+  + getModelo() : String
+  + setModelo(modelo : String) : void
+  + getTelevisao() : Televisao
+  + setTelevisao(televisao : Televisao) : void
+  + aumentarVolume() : void
+  + diminuirVolume() : void
+  + mudarCanal(novoCanal : int) : void
+  + mudarCanal(canal : Canal) : void
+  + toString() : String
+}
+
+class Canal {
+  - numero : int
+  - nome : String
+  + Canal(numero : int, nome : String)
+  + getNumero() : int
+  + setNumero(numero : int) : void
+  + getNome() : String
+  + setNome(nome : String) : void
+  + toString() : String
+}
+
+ControleRemoto "1" --> "1" Televisao : controla
+ControleRemoto "1" --> "1" Canal : sintoniza
+Televisao "1" --> "1" Canal : exibe
+@enduml

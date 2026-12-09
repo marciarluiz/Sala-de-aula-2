@@ -1,0 +1,33 @@
+@startuml
+class Pessoa {
+  - nome : String
+  - idade : int
+  + Pessoa(nome : String, idade : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getIdade() : int
+  + setIdade(idade : int) : void
+  + apresentar() : void
+}
+
+class Aluno {
+  - curso : String
+  + Aluno(nome : String, idade : int, curso : String)
+  + getCurso() : String
+  + setCurso(curso : String) : void
+  + estudar() : void
+  + apresentar() : void
+}
+
+class Professor {
+  - disciplina : String
+  + Professor(nome : String, idade : int, disciplina : String)
+  + getDisciplina() : String
+  + setDisciplina(disciplina : String) : void
+  + ensinar() : void
+  + apresentar() : void
+}
+
+Pessoa <|-- Aluno
+Pessoa <|-- Professor
+@enduml

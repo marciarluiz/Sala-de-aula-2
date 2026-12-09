@@ -1,0 +1,22 @@
+@startuml
+class Animal {
+  - nome : String
+  + Animal(nome : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + emitirSom() : void
+}
+
+class Cachorro {
+  + Cachorro(nome : String)
+  + emitirSom() : void
+}
+
+class Gato {
+  + Gato(nome : String)
+  + emitirSom() : void
+}
+
+Animal <|-- Cachorro
+Animal <|-- Gato
+@enduml

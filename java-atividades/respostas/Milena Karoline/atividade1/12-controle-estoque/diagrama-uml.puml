@@ -1,0 +1,52 @@
+@startuml
+class Produto {
+  - nome : String
+  - preco : double
+  - quantidade : int
+  + Produto(nome : String, preco : double, quantidade : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getPreco() : double
+  + setPreco(preco : double) : void
+  + getQuantidade() : int
+  + adicionarEstoque(quantidadeAdicionada : int) : void
+  + retirarEstoque(quantidadeRetirada : int) : boolean
+  + mostrarEstoque() : void
+  + toString() : String
+}
+
+class Estoque {
+  - nome : String
+  - produtos : List<Produto>
+  + Estoque(nome : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getProdutos() : List<Produto>
+  + adicionarProduto(produto : Produto) : void
+  + buscarProduto(nomeProduto : String) : Produto
+  + mostrarEstoque() : void
+  + toString() : String
+}
+
+class MovimentacaoEstoque {
+  - tipo : String
+  - produto : Produto
+  - quantidade : int
+  - data : String
+  + MovimentacaoEstoque(tipo : String, produto : Produto, quantidade : int, data : String)
+  + getTipo() : String
+  + setTipo(tipo : String) : void
+  + getProduto() : Produto
+  + setProduto(produto : Produto) : void
+  + getQuantidade() : int
+  + setQuantidade(quantidade : int) : void
+  + getData() : String
+  + setData(data : String) : void
+  + registrar() : boolean
+  + mostrarMovimentacao() : void
+  + toString() : String
+}
+
+Estoque "1" *-- "1..*" Produto : contem
+MovimentacaoEstoque "1" --> "1" Produto : movimenta
+@enduml
