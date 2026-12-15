@@ -1,0 +1,21 @@
+*/Atividade 11
+Respostas
+B) Um modelo que define atributos e comportamentos de objetos 
+Atividade 12
+C) O encapsulamento protege os atributos e controla o acesso aos dados por meio de metodos.
+Atividade 13
+E) Professor e Aluno sao subclasses de Pessoa 
+Atividade 14
+A) Polimorfismo: Permite que metodos com o mesmo nome apresentem comportamentos diferentes.
+Atividade 15
+D) E um linguagem visual padronizada ultilizada para especificar, visualizar e documentar sistemas.
+Atividade 16
+B) Publico, Privado e Protegido.
+Atividade 17 
+C) OS atributos sao privados e os metodos apresentados sao publicos 
+Atividade 18 
+A) 1 para 0..*
+Atividade 19 
+E) Diagrama de casos de uso representa funcionalidades e atores; diagrama de classes representa classes e relacionamentos; diagrama de sequencia representa interacoes ao longo do tempo.
+Atividade 20
+B) A classe Cachorro herda da classe Animal e sobrescreve o metodo emitirSom(), fazendo com que a mensagem "Au au!" seja exibida.*/

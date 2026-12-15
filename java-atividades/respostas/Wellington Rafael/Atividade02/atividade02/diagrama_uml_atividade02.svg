@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="851" height="558" viewBox="0 0 851 558" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline points="227.0,346 227.0,301 425.5,301 425.5,270" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="642.5,346 642.5,301 425.5,301 425.5,270" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="425.5,256 416.5,272 434.5,272" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="287.7" y="40" width="275.6" height="216" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="287.7" y1="70" x2="563.3" y2="70" stroke="#000" stroke-width="1.5"/>
+<line x1="287.7" y1="118" x2="563.3" y2="118" stroke="#000" stroke-width="1.5"/>
+<text x="425.5" y="60" text-anchor="middle" font-weight="bold" font-size="14">Animal</text>
+<text x="297.7" y="88" font-size="12">- nome: String</text>
+<text x="297.7" y="106" font-size="12">- idade: int</text>
+<text x="297.7" y="136" font-size="12">+ Animal(nome: String, idade: int)</text>
+<text x="297.7" y="154" font-size="12">+ getNome(): String</text>
+<text x="297.7" y="172" font-size="12">+ setNome(nome: String): void</text>
+<text x="297.7" y="190" font-size="12">+ getIdade(): int</text>
+<text x="297.7" y="208" font-size="12">+ setIdade(idade: int): void</text>
+<text x="297.7" y="226" font-size="12">+ emitirSom(): void</text>
+<text x="297.7" y="244" font-size="12">+ exibirDados(): void</text>
+<rect x="30.0" y="346" width="394.0" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="376" x2="424.0" y2="376" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="406" x2="424.0" y2="406" stroke="#000" stroke-width="1.5"/>
+<text x="227.0" y="366" text-anchor="middle" font-weight="bold" font-size="14">Cachorro</text>
+<text x="40.0" y="394" font-size="12">- raca: String</text>
+<text x="40.0" y="424" font-size="12">+ Cachorro(nome: String, idade: int, raca: String)</text>
+<text x="40.0" y="442" font-size="12">+ getRaca(): String</text>
+<text x="40.0" y="460" font-size="12">+ setRaca(raca: String): void</text>
+<text x="40.0" y="478" font-size="12">+ emitirSom(): void</text>
+<text x="40.0" y="496" font-size="12">+ exibirDados(): void</text>
+<rect x="464.0" y="346" width="357.0" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="464.0" y1="376" x2="821.0" y2="376" stroke="#000" stroke-width="1.5"/>
+<line x1="464.0" y1="406" x2="821.0" y2="406" stroke="#000" stroke-width="1.5"/>
+<text x="642.5" y="366" text-anchor="middle" font-weight="bold" font-size="14">Gato</text>
+<text x="474.0" y="394" font-size="12">- cor: String</text>
+<text x="474.0" y="424" font-size="12">+ Gato(nome: String, idade: int, cor: String)</text>
+<text x="474.0" y="442" font-size="12">+ getCor(): String</text>
+<text x="474.0" y="460" font-size="12">+ setCor(cor: String): void</text>
+<text x="474.0" y="478" font-size="12">+ emitirSom(): void</text>
+<text x="474.0" y="496" font-size="12">+ exibirDados(): void</text>
+<text x="30" y="530" font-size="11">Visibilidade: + público | - privado | # protegido. Seta com triângulo vazado = herança (extends).</text>
+</svg>

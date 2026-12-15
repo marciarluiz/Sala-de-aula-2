@@ -1,0 +1,52 @@
+@startuml
+class Aluno {
+  - nome : String
+  - idade : int
+  - curso : String
+  - matricula : String
+  + Aluno(nome : String, idade : int, curso : String, matricula : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getIdade() : int
+  + setIdade(idade : int) : void
+  + getCurso() : String
+  + setCurso(curso : String) : void
+  + getMatricula() : String
+  + setMatricula(matricula : String) : void
+  + exibirDados() : void
+}
+class Curso {
+  - nome : String
+  - codigo : String
+  - cargaHoraria : int
+  + Curso(nome : String, codigo : String, cargaHoraria : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getCodigo() : String
+  + setCodigo(codigo : String) : void
+  + getCargaHoraria() : int
+  + setCargaHoraria(cargaHoraria : int) : void
+  + exibirDados() : void
+}
+class Matricula {
+  - numero : String
+  - dataMatricula : String
+  - aluno : Aluno
+  + Matricula(numero : String, dataMatricula : String, aluno : Aluno)
+  + getNumero() : String
+  + setNumero(numero : String) : void
+  + getDataMatricula() : String
+  + setDataMatricula(dataMatricula : String) : void
+  + getAluno() : Aluno
+  + setAluno(aluno : Aluno) : void
+  + exibirDados() : void
+}
+class Main {
+  + main(args : String[]) : void
+}
+Aluno "1" --> "1" Curso : cursa
+Matricula "1" --> "1" Aluno : pertence a
+Main ..> Aluno : usa
+Main ..> Curso : usa
+Main ..> Matricula : usa
+@enduml

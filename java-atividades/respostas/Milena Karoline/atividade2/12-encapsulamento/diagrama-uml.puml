@@ -1,0 +1,42 @@
+@startuml
+class ContaBancaria {
+  - numeroConta : int
+  - titular : String
+  - saldo : double
+  + ContaBancaria(numeroConta : int, titular : String, saldo : double)
+  + getNumeroConta() : int
+  + getTitular() : String
+  + setTitular(titular : String) : void
+  + getSaldo() : double
+  + depositar(valor : double) : void
+  + sacar(valor : double) : void
+  + exibirSaldo() : void
+}
+
+class Cliente {
+  - nome : String
+  - cpf : String
+  - conta : ContaBancaria
+  + Cliente(nome : String, cpf : String, conta : ContaBancaria)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getCpf() : String
+  + getConta() : ContaBancaria
+  + setConta(conta : ContaBancaria) : void
+  + exibirDados() : void
+}
+
+class Transacao {
+  - tipo : String
+  - valor : double
+  + Transacao(tipo : String, valor : double)
+  + getTipo() : String
+  + setTipo(tipo : String) : void
+  + getValor() : double
+  + setValor(valor : double) : void
+  + registrar(conta : ContaBancaria) : void
+}
+
+Cliente "1" --> "1" ContaBancaria : possui
+Transacao --> ContaBancaria : registra em
+@enduml

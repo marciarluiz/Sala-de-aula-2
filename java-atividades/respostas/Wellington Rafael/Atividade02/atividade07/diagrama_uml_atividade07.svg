@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1006" height="558" viewBox="0 0 1006 558" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline points="256.6,346 256.6,301 503.20000000000005,301 503.20000000000005,270" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="749.8000000000001,346 749.8000000000001,301 503.20000000000005,301 503.20000000000005,270" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="503.20000000000005,256 494.20000000000005,272 512.2,272" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="284.0" y="40" width="438.40000000000003" height="216" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="284.0" y1="70" x2="722.4000000000001" y2="70" stroke="#000" stroke-width="1.5"/>
+<line x1="284.0" y1="118" x2="722.4000000000001" y2="118" stroke="#000" stroke-width="1.5"/>
+<text x="503.20000000000005" y="60" text-anchor="middle" font-weight="bold" font-size="14">MaterialBiblioteca</text>
+<text x="294.0" y="88" font-size="12">- titulo: String</text>
+<text x="294.0" y="106" font-size="12">- anoPublicacao: int</text>
+<text x="294.0" y="136" font-size="12">+ MaterialBiblioteca(titulo: String, anoPublicacao: int)</text>
+<text x="294.0" y="154" font-size="12">+ getTitulo(): String</text>
+<text x="294.0" y="172" font-size="12">+ setTitulo(titulo: String): void</text>
+<text x="294.0" y="190" font-size="12">+ getAnoPublicacao(): int</text>
+<text x="294.0" y="208" font-size="12">+ setAnoPublicacao(ano: int): void</text>
+<text x="294.0" y="226" font-size="12">+ calcularPrazoEmprestimo(): int</text>
+<text x="294.0" y="244" font-size="12">+ exibirInformacoes(): void</text>
+<rect x="30.0" y="346" width="453.20000000000005" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="376" x2="483.20000000000005" y2="376" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="406" x2="483.20000000000005" y2="406" stroke="#000" stroke-width="1.5"/>
+<text x="256.6" y="366" text-anchor="middle" font-weight="bold" font-size="14">Livro</text>
+<text x="40.0" y="394" font-size="12">- autor: String</text>
+<text x="40.0" y="424" font-size="12">+ Livro(titulo: String, anoPublicacao: int, autor: String)</text>
+<text x="40.0" y="442" font-size="12">+ getAutor(): String</text>
+<text x="40.0" y="460" font-size="12">+ setAutor(autor: String): void</text>
+<text x="40.0" y="478" font-size="12">+ calcularPrazoEmprestimo(): int</text>
+<text x="40.0" y="496" font-size="12">+ exibirInformacoes(): void</text>
+<rect x="523.2" y="346" width="453.20000000000005" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="523.2" y1="376" x2="976.4000000000001" y2="376" stroke="#000" stroke-width="1.5"/>
+<line x1="523.2" y1="406" x2="976.4000000000001" y2="406" stroke="#000" stroke-width="1.5"/>
+<text x="749.8000000000001" y="366" text-anchor="middle" font-weight="bold" font-size="14">Revista</text>
+<text x="533.2" y="394" font-size="12">- edicao: int</text>
+<text x="533.2" y="424" font-size="12">+ Revista(titulo: String, anoPublicacao: int, edicao: int)</text>
+<text x="533.2" y="442" font-size="12">+ getEdicao(): int</text>
+<text x="533.2" y="460" font-size="12">+ setEdicao(edicao: int): void</text>
+<text x="533.2" y="478" font-size="12">+ calcularPrazoEmprestimo(): int</text>
+<text x="533.2" y="496" font-size="12">+ exibirInformacoes(): void</text>
+<text x="30" y="530" font-size="11">Visibilidade: + público | - privado | # protegido. Seta com triângulo vazado = herança (extends).</text>
+</svg>

@@ -1,0 +1,26 @@
+
+classDiagram
+    class Funcionario {
+        -String nome
+        -double salario
+        +Funcionario(String nome, double salario)
+        +double calcularSalario()
+        +void exibirDados()
+        +String getNome()
+        +double getSalario()
+    }
+
+    class Gerente {
+        -double bonus
+        +Gerente(String nome, double salario, double bonus)
+        +double calcularSalario()
+    }
+
+    class Vendedor {
+        -double comissao
+        +Vendedor(String nome, double salario, double comissao)
+        +double calcularSalario()
+    }
+
+    Funcionario <|-- Gerente
+    Funcionario <|-- Vendedor

@@ -1,0 +1,28 @@
+@startuml
+abstract class FormaGeometrica {
+    + FormaGeometrica()
+    + calcularArea() : double
+    + exibirResultado() : void
+}
+class Circulo {
+    - raio : double
+    + Circulo(double raio)
+    + getRaio() : double
+    + setRaio(double raio) : void
+    + calcularArea() : double
+    + exibirResultado() : void
+}
+class Retangulo {
+    - base : double
+    - altura : double
+    + Retangulo(double base, double altura)
+    + getBase() : double
+    + setBase(double base) : void
+    + getAltura() : double
+    + setAltura(double altura) : void
+    + calcularArea() : double
+    + exibirResultado() : void
+}
+FormaGeometrica <|-- Circulo
+FormaGeometrica <|-- Retangulo
+@enduml
