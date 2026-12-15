@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1225" height="570" viewBox="0 0 1225 570" font-family="Consolas, Menlo, monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="tri" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L15,7 L1,13 Z" fill="#fff" stroke="#222" stroke-width="1.5"/></marker></defs>
+<polyline points="273.0,370.0 273.0,325.0 612.4,325.0 612.4,280.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<polyline points="880.4,370.0 880.4,325.0 612.4,325.0 612.4,280.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<rect x="411.4" y="30.0" width="402.0" height="250.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="612.4" y="52.0" text-anchor="middle" font-weight="bold" font-size="14">Dispositivo</text>
+<line x1="411.4" y1="64.0" x2="813.4" y2="64.0" stroke="#222"/>
+<text x="421.4" y="79.0">- marca: String</text>
+<text x="421.4" y="99.0">- ligado: boolean</text>
+<line x1="411.4" y1="112.0" x2="813.4" y2="112.0" stroke="#222"/>
+<text x="421.4" y="127.0">+ Dispositivo(marca: String, ligado: boolean)</text>
+<text x="421.4" y="147.0">+ getMarca(): String</text>
+<text x="421.4" y="167.0">+ setMarca(marca: String): void</text>
+<text x="421.4" y="187.0">+ isLigado(): boolean</text>
+<text x="421.4" y="207.0">+ setLigado(ligado: boolean): void</text>
+<text x="421.4" y="227.0">+ ligar(): void</text>
+<text x="421.4" y="247.0">+ desligar(): void</text>
+<text x="421.4" y="267.0">+ exibirEstado(): void</text>
+<rect x="30.0" y="370.0" width="486.0" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="273.0" y="392.0" text-anchor="middle" font-weight="bold" font-size="14">Televisao</text>
+<line x1="30.0" y1="404.0" x2="516.0" y2="404.0" stroke="#222"/>
+<text x="40.0" y="419.0">- canal: int</text>
+<line x1="30.0" y1="432.0" x2="516.0" y2="432.0" stroke="#222"/>
+<text x="40.0" y="447.0">+ Televisao(marca: String, ligado: boolean, canal: int)</text>
+<text x="40.0" y="467.0">+ getCanal(): int</text>
+<text x="40.0" y="487.0">+ setCanal(canal: int): void</text>
+<text x="40.0" y="507.0">+ ligar(): void</text>
+<text x="40.0" y="527.0">+ exibirEstado(): void</text>
+<rect x="566.0" y="370.0" width="628.8" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="880.4" y="392.0" text-anchor="middle" font-weight="bold" font-size="14">Computador</text>
+<line x1="566.0" y1="404.0" x2="1194.8" y2="404.0" stroke="#222"/>
+<text x="576.0" y="419.0">- sistemaOperacional: String</text>
+<line x1="566.0" y1="432.0" x2="1194.8" y2="432.0" stroke="#222"/>
+<text x="576.0" y="447.0">+ Computador(marca: String, ligado: boolean, sistemaOperacional: String)</text>
+<text x="576.0" y="467.0">+ getSistemaOperacional(): String</text>
+<text x="576.0" y="487.0">+ setSistemaOperacional(sistemaOperacional: String): void</text>
+<text x="576.0" y="507.0">+ ligar(): void</text>
+<text x="576.0" y="527.0">+ exibirEstado(): void</text>
+</svg>
