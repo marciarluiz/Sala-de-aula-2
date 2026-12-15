@@ -1,0 +1,26 @@
+@startuml
+' Sistema de Veículos
+
+    class Veiculo {
+        -String marca
+        -String modelo
+        -int ano
+        +Veiculo(String marca, String modelo, int ano)
+        +ligar() void
+        +exibirInformacoes() void
+    }
+    class Carro {
+        -int numeroPortas
+        +Carro(String marca, String modelo, int ano, int numeroPortas)
+        +ligar() void
+        +exibirInformacoes() void
+    }
+    class Moto {
+        -int cilindradas
+        +Moto(String marca, String modelo, int ano, int cilindradas)
+        +ligar() void
+        +exibirInformacoes() void
+    }
+    Carro <|-- Veiculo
+    Moto <|-- Veiculo
+@enduml
