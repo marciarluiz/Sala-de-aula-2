@@ -1,0 +1,28 @@
+@startuml
+class Pagamento {
+    - valor : double
+    + Pagamento(double valor)
+    + getValor() : double
+    + setValor(double valor) : void
+    + processarPagamento() : void
+    + exibirComprovante() : void
+}
+class PagamentoPix {
+    - chavePix : String
+    + PagamentoPix(double valor, String chavePix)
+    + getChavePix() : String
+    + setChavePix(String chavePix) : void
+    + processarPagamento() : void
+    + exibirComprovante() : void
+}
+class PagamentoCartao {
+    - numeroParcelas : int
+    + PagamentoCartao(double valor, int numeroParcelas)
+    + getNumeroParcelas() : int
+    + setNumeroParcelas(int numeroParcelas) : void
+    + processarPagamento() : void
+    + exibirComprovante() : void
+}
+Pagamento <|-- PagamentoPix
+Pagamento <|-- PagamentoCartao
+@enduml

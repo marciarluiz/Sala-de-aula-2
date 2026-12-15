@@ -1,0 +1,48 @@
+@startuml
+class Produto {
+  - nome : String
+  - preco : double
+  - quantidade : int
+  + Produto(nome : String, preco : double, quantidade : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getPreco() : double
+  + setPreco(preco : double) : void
+  + getQuantidade() : int
+  + setQuantidade(quantidade : int) : void
+  + calcularValorEstoque() : double
+  + exibirProduto() : void
+  + aplicarDesconto(percentual : double) : void
+}
+class Categoria {
+  - nome : String
+  - descricao : String
+  + Categoria(nome : String, descricao : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getDescricao() : String
+  + setDescricao(descricao : String) : void
+  + exibirDados() : void
+}
+class Estoque {
+  - codigo : String
+  - local : String
+  - produto : Produto
+  + Estoque(codigo : String, local : String, produto : Produto)
+  + getCodigo() : String
+  + setCodigo(codigo : String) : void
+  + getLocal() : String
+  + setLocal(local : String) : void
+  + getProduto() : Produto
+  + setProduto(produto : Produto) : void
+  + exibirEstoque() : void
+}
+class Main {
+  + main(args : String[]) : void
+}
+Produto "1" --> "1" Categoria : pertence a
+Estoque "1" --> "1" Produto : controla
+Main ..> Produto : usa
+Main ..> Categoria : usa
+Main ..> Estoque : usa
+@enduml
