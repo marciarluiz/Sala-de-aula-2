@@ -1,0 +1,29 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="VCESm5kYB2h7HqCyvVOi">
+    <mxGraphModel dx="865" dy="617" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GMomcq78t0pU1KG2ujsH-5" parent="1" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#00188D;shape=mxgraph.mscae.enterprise.application_blank;labelPerimeter=1;" value="&lt;h2&gt;&lt;strong&gt;Funcionario&lt;/strong&gt;&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;nome: String&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;salario: double&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Funcionario(nome, salario)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;calcularSalario(): double&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;exibirDados(): void&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;getSalario(): double&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="43" width="50" x="414" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="GMomcq78t0pU1KG2ujsH-12" edge="1" parent="1" source="GMomcq78t0pU1KG2ujsH-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;curveGeometry=1;curved=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GMomcq78t0pU1KG2ujsH-6" parent="1" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#00188D;shape=mxgraph.mscae.enterprise.application_blank;labelPerimeter=1;" value="&#xa;&lt;h2&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Gerente&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;&lt;p&gt;&lt;span&gt;- bonus: double&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;Gerente(nome, salario, bonus)&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;calcularSalario(): double&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="43" width="50" x="100" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="GMomcq78t0pU1KG2ujsH-11" edge="1" parent="1" source="GMomcq78t0pU1KG2ujsH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;curveGeometry=1;curved=1;" target="GMomcq78t0pU1KG2ujsH-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GMomcq78t0pU1KG2ujsH-7" parent="1" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#00188D;shape=mxgraph.mscae.enterprise.application_blank;labelPerimeter=1;" value="&#xa;&lt;h2&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Vendedor&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;&lt;p&gt;&lt;span&gt;- comissao: double&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;Vendedor(nome, salario, comissao)&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;calcularSalario(): double&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="43" width="50" x="730" y="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
