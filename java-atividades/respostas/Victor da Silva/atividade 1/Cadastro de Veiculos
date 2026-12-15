@@ -1,0 +1,47 @@
+
+public class Carro {
+    String modelo;
+    String marca;
+    int ano;
+    boolean ligado = false;
+
+    void ligar() {
+        if (!ligado) {
+            ligado = true;
+            System.out.println("Carro ligado!");
+        } else {
+            System.out.println("O carro já está ligado!");
+        }
+    }
+
+    void desligar() {
+        ligado = false;
+        System.out.println("Carro desligado!");
+    }
+
+    void exibirInformacoes() {
+        System.out.println(modelo + " - " + marca + " - " + ano);
+    }
+
+    public static void main(String[] args) {
+        Carro carro1 = new Carro();
+        Carro carro2 = new Carro();
+
+        carro1.modelo = "Civic";
+        carro1.marca = "Honda";
+        carro1.ano = 2022;
+
+        carro2.modelo = "Onix";
+        carro2.marca = "Chevrolet";
+        carro2.ano = 2023;
+
+        carro1.ligar();
+        carro1.ligar();
+        carro1.desligar();
+
+        carro2.ligar();
+
+        carro1.exibirInformacoes();
+        carro2.exibirInformacoes();
+    }
+}

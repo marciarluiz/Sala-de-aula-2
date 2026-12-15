@@ -1,0 +1,37 @@
+
+public class Aluno {
+    String nome;
+    double nota1;
+    double nota2;
+
+    double calcularMedia() {
+        return (nota1 + nota2) / 2;
+    }
+
+    void exibirResultado() {
+        System.out.println("Aluno: " + nome);
+        System.out.println("Média: " + calcularMedia());
+
+        if (calcularMedia() >= 7) {
+            System.out.println("Aprovado!");
+        } else {
+            System.out.println("Reprovado!");
+        }
+    }
+
+    public static void main(String[] args) {
+        Aluno a1 = new Aluno();
+        Aluno a2 = new Aluno();
+
+        a1.nome = "Pedro";
+        a1.nota1 = 8;
+        a1.nota2 = 9;
+
+        a2.nome = "Lucas";
+        a2.nota1 = 5;
+        a2.nota2 = 6;
+
+        a1.exibirResultado();
+        a2.exibirResultado();
+    }
+}

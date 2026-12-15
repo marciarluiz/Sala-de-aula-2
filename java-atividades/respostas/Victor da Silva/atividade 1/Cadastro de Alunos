@@ -1,0 +1,39 @@
+
+public class Aluno {
+    String nome;
+    int idade;
+    String curso;
+    String matricula;
+
+    void exibirDados() {
+        System.out.println("Nome: " + nome);
+        System.out.println("Idade: " + idade);
+        System.out.println("Curso: " + curso);
+        System.out.println("Matrícula: " + matricula);
+    }
+
+    public static void main(String[] args) {
+        Aluno aluno1 = new Aluno();
+        Aluno aluno2 = new Aluno();
+        Aluno aluno3 = new Aluno();
+
+        aluno1.nome = "Pedro";
+        aluno1.idade = 20;
+        aluno1.curso = "ADS";
+        aluno1.matricula = "001";
+
+        aluno2.nome = "Maria";
+        aluno2.idade = 19;
+        aluno2.curso = "ADS";
+        aluno2.matricula = "002";
+
+        aluno3.nome = "Lucas";
+        aluno3.idade = 21;
+        aluno3.curso = "ADS";
+        aluno3.matricula = "003";
+
+        aluno1.exibirDados();
+        aluno2.exibirDados();
+        aluno3.exibirDados();
+    }
+}
