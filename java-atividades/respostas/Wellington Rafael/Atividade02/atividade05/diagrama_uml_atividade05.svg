@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="576" viewBox="0 0 1162 576" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline points="286.20000000000005,364 286.20000000000005,319 580.9000000000001,319 580.9000000000001,288" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="857.1000000000001,364 857.1000000000001,319 580.9000000000001,319 580.9000000000001,288" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="580.9000000000001,274 571.9000000000001,290 589.9000000000001,290" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="395.0000000000001" y="40" width="371.8" height="234" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="395.0000000000001" y1="70" x2="766.8000000000002" y2="70" stroke="#000" stroke-width="1.5"/>
+<line x1="395.0000000000001" y1="118" x2="766.8000000000002" y2="118" stroke="#000" stroke-width="1.5"/>
+<text x="580.9000000000001" y="60" text-anchor="middle" font-weight="bold" font-size="14">ContaBancaria</text>
+<text x="405.0000000000001" y="88" font-size="12">- titular: String</text>
+<text x="405.0000000000001" y="106" font-size="12">- saldo: double</text>
+<text x="405.0000000000001" y="136" font-size="12">+ ContaBancaria(titular: String, saldo: double)</text>
+<text x="405.0000000000001" y="154" font-size="12">+ getTitular(): String</text>
+<text x="405.0000000000001" y="172" font-size="12">+ setTitular(titular: String): void</text>
+<text x="405.0000000000001" y="190" font-size="12">+ getSaldo(): double</text>
+<text x="405.0000000000001" y="208" font-size="12">+ setSaldo(saldo: double): void</text>
+<text x="405.0000000000001" y="226" font-size="12">+ depositar(valor: double): void</text>
+<text x="405.0000000000001" y="244" font-size="12">+ sacar(valor: double): void</text>
+<text x="405.0000000000001" y="262" font-size="12">+ exibirSaldo(): void</text>
+<rect x="30.0" y="364" width="512.4000000000001" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="394" x2="542.4000000000001" y2="394" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="424" x2="542.4000000000001" y2="424" stroke="#000" stroke-width="1.5"/>
+<text x="286.20000000000005" y="384" text-anchor="middle" font-weight="bold" font-size="14">ContaCorrente</text>
+<text x="40.0" y="412" font-size="12">- taxaSaque: double</text>
+<text x="40.0" y="442" font-size="12">+ ContaCorrente(titular: String, saldo: double, taxaSaque: double)</text>
+<text x="40.0" y="460" font-size="12">+ getTaxaSaque(): double</text>
+<text x="40.0" y="478" font-size="12">+ setTaxaSaque(taxaSaque: double): void</text>
+<text x="40.0" y="496" font-size="12">+ sacar(valor: double): void</text>
+<text x="40.0" y="514" font-size="12">+ exibirSaldo(): void</text>
+<rect x="582.4000000000001" y="364" width="549.4" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="582.4000000000001" y1="394" x2="1131.8000000000002" y2="394" stroke="#000" stroke-width="1.5"/>
+<line x1="582.4000000000001" y1="424" x2="1131.8000000000002" y2="424" stroke="#000" stroke-width="1.5"/>
+<text x="857.1000000000001" y="384" text-anchor="middle" font-weight="bold" font-size="14">ContaPoupanca</text>
+<text x="592.4000000000001" y="412" font-size="12">- taxaRendimento: double</text>
+<text x="592.4000000000001" y="442" font-size="12">+ ContaPoupanca(titular: String, saldo: double, taxaRendimento: double)</text>
+<text x="592.4000000000001" y="460" font-size="12">+ getTaxaRendimento(): double</text>
+<text x="592.4000000000001" y="478" font-size="12">+ setTaxaRendimento(taxaRendimento: double): void</text>
+<text x="592.4000000000001" y="496" font-size="12">+ sacar(valor: double): void</text>
+<text x="592.4000000000001" y="514" font-size="12">+ exibirSaldo(): void</text>
+<text x="30" y="548" font-size="11">Visibilidade: + público | - privado | # protegido. Seta com triângulo vazado = herança (extends).</text>
+</svg>
