@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+/home/johnata-ruan/Documentos/Atividades Java/Sala-de-aula-2/java-atividades/respostas/Johnata Ruan/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
