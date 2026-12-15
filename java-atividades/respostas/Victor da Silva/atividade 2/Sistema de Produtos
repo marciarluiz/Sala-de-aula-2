@@ -1,0 +1,81 @@
+
+class Produto {
+    private String nome;
+    private double preco;
+
+    public Produto(String nome, double preco) {
+        this.nome = nome;
+        this.preco = preco;
+    }
+
+    public double calcularDesconto() {
+        return 0;
+    }
+
+    public void exibirProduto() {
+        double desconto = calcularDesconto();
+        System.out.println("Produto: " + nome);
+        System.out.println("Preço original: R$ " + preco);
+        System.out.println("Desconto: R$ " + desconto);
+        System.out.println("Preço final: R$ " + (preco - desconto));
+    }
+
+    protected double getPreco() {
+        return preco;
+    }
+}
+
+class ProdutoEletronico extends Produto {
+    private int garantiaMeses;
+
+    public ProdutoEletronico(String nome, double preco, int garantiaMeses) {
+        super(nome, preco);
+        this.garantiaMeses = garantiaMeses;
+    }
+
+    @Override
+    public double calcularDesconto() {
+        return getPreco() * 0.10;
+    }
+
+    @Override
+    public void exibirProduto() {
+        super.exibirProduto();
+        System.out.println("Garantia: " + garantiaMeses + " meses");
+    }
+}
+
+class ProdutoAlimenticio extends Produto {
+    private String dataValidade;
+
+    public ProdutoAlimenticio(String nome, double preco, String dataValidade) {
+        super(nome, preco);
+        this.dataValidade = dataValidade;
+    }
+
+    @Override
+    public double calcularDesconto() {
+        return getPreco() * 0.05;
+    }
+
+    @Override
+    public void exibirProduto() {
+        super.exibirProduto();
+        System.out.println("Validade: " + dataValidade);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        ProdutoEletronico p1 = new ProdutoEletronico("Celular", 1500, 12);
+        ProdutoEletronico p2 = new ProdutoEletronico("Notebook", 3000, 24);
+
+        ProdutoAlimenticio p3 = new ProdutoAlimenticio("Arroz", 30, "10/2027");
+        ProdutoAlimenticio p4 = new ProdutoAlimenticio("Feijão", 10, "05/2027");
+
+        p1.exibirProduto();
+        p2.exibirProduto();
+        p3.exibirProduto();
+        p4.exibirProduto();
+    }
+}

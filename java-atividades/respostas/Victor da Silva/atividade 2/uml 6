@@ -1,0 +1,10 @@
+    FormaGeometrica
+    <<abstract>>
+    + calcularArea()
+    + exibirResultado()
+          △
+         / \
+        /   \
+    Circulo  Retangulo
+    - raio   - base
+             - altura

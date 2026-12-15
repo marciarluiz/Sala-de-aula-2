@@ -1,0 +1,10 @@
+       Animal
+       - nome
+       - idade
+       + emitirSom()
+       + exibirDados()
+          △
+         / \
+        /   \
+  Cachorro  Gato
+  - raca    - cor

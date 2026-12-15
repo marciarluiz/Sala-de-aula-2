@@ -1,0 +1,9 @@
+       Pagamento
+       - valor
+       + processarPagamento()
+       + exibirComprovante()
+          △
+         / \
+        /   \
+ PagamentoPix  PagamentoCartao
+ - chavePix    - numeroParcelas

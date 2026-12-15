@@ -1,0 +1,81 @@
+
+class Transporte {
+    private String modelo;
+    private int capacidadePassageiros;
+
+    public Transporte(String modelo, int capacidadePassageiros) {
+        this.modelo = modelo;
+        this.capacidadePassageiros = capacidadePassageiros;
+    }
+
+    public void mover() {
+        System.out.println("Transporte em movimento");
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Capacidade: " + capacidadePassageiros);
+    }
+}
+
+class Onibus extends Transporte {
+    private double tarifa;
+
+    public Onibus(String modelo, int capacidade, double tarifa) {
+        super(modelo, capacidade);
+        this.tarifa = tarifa;
+    }
+
+    @Override
+    public void mover() {
+        System.out.println("Ônibus transportando passageiros");
+    }
+
+    @Override
+    public void exibirInformacoes() {
+        super.exibirInformacoes();
+        System.out.println("Tarifa: R$ " + tarifa);
+    }
+}
+
+class Bicicleta extends Transporte {
+    private String tipo;
+
+    public Bicicleta(String modelo, int capacidade, String tipo) {
+        super(modelo, capacidade);
+        this.tipo = tipo;
+    }
+
+    @Override
+    public void mover() {
+        System.out.println("Bicicleta em movimento");
+    }
+
+    @Override
+    public void exibirInformacoes() {
+        super.exibirInformacoes();
+        System.out.println("Tipo: " + tipo);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Onibus o1 = new Onibus("Mercedes", 40, 4.50);
+        Onibus o2 = new Onibus("Volvo", 50, 5.00);
+
+        Bicicleta b1 = new Bicicleta("Caloi", 1, "Mountain Bike");
+        Bicicleta b2 = new Bicicleta("Monark", 1, "Urbana");
+
+        o1.mover();
+        o1.exibirInformacoes();
+
+        o2.mover();
+        o2.exibirInformacoes();
+
+        b1.mover();
+        b1.exibirInformacoes();
+
+        b2.mover();
+        b2.exibirInformacoes();
+    }
+}

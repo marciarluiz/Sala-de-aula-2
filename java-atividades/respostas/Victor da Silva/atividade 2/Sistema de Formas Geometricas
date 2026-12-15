@@ -1,0 +1,46 @@
+
+abstract class FormaGeometrica {
+    public abstract double calcularArea();
+
+    public void exibirResultado() {
+        System.out.println("Área: " + calcularArea());
+    }
+}
+
+class Circulo extends FormaGeometrica {
+    private double raio;
+
+    public Circulo(double raio) {
+        this.raio = raio;
+    }
+
+    @Override
+    public double calcularArea() {
+        return Math.PI * raio * raio;
+    }
+}
+
+class Retangulo extends FormaGeometrica {
+    private double base;
+    private double altura;
+
+    public Retangulo(double base, double altura) {
+        this.base = base;
+        this.altura = altura;
+    }
+
+    @Override
+    public double calcularArea() {
+        return base * altura;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Circulo c = new Circulo(5);
+        Retangulo r = new Retangulo(4, 6);
+
+        c.exibirResultado();
+        r.exibirResultado();
+    }
+}

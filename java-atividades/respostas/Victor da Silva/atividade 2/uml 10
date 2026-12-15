@@ -1,0 +1,10 @@
+       Transporte
+       - modelo
+       - capacidadePassageiros
+       + mover()
+       + exibirInformacoes()
+          △
+         / \
+        /   \
+     Onibus  Bicicleta
+     - tarifa - tipo
