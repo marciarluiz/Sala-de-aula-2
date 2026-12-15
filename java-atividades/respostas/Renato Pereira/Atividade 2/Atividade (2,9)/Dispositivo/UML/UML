@@ -1,0 +1,28 @@
+
+@startuml
+
+class Dispositivo {
+    -marca: String
+    -ligado: boolean
+    +Dispositivo(marca: String)
+    +ligar(): void
+    +desligar(): void
+    +exibirEstado(): void
+}
+
+class Televisao {
+    -canal: int
+    +Televisao(marca, canal)
+    +ligar(): void
+}
+
+class Computador {
+    -sistemaOperacional: String
+    +Computador(marca, sistemaOperacional)
+    +ligar(): void
+}
+
+Dispositivo <|-- Televisao
+Dispositivo <|-- Computador
+
+@enduml
