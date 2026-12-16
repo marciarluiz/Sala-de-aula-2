@@ -1,0 +1,38 @@
+@startuml
+class Pessoa {
+  - nome : String
+  # email : String
+  - idade : int
+  + Pessoa(nome : String, email : String, idade : int)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getEmail() : String
+  + setEmail(email : String) : void
+  + getIdade() : int
+  + setIdade(idade : int) : void
+  + apresentar() : void
+}
+
+class Aluno {
+  - matricula : int
+  + Aluno(nome : String, email : String, idade : int, matricula : int)
+  + getMatricula() : int
+  + setMatricula(matricula : int) : void
+  + mostrarEmailHerdado() : void
+  + apresentar() : void
+}
+
+class Escola {
+  - nome : String
+  - cidade : String
+  + Escola(nome : String, cidade : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getCidade() : String
+  + setCidade(cidade : String) : void
+  + matricular(aluno : Aluno) : void
+}
+
+Pessoa <|-- Aluno
+Escola --> Aluno : matricula
+@enduml

@@ -1,0 +1,1 @@
+b) Um modelo que define atributos e comportamentos de objetos.

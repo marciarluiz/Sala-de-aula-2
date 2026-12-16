@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="558" viewBox="0 0 1162 558" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline points="293.6,346 293.6,301 580.9000000000001,301 580.9000000000001,270" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="864.5,346 864.5,301 580.9000000000001,301 580.9000000000001,270" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="580.9000000000001,256 571.9000000000001,272 589.9000000000001,272" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="361.70000000000005" y="40" width="438.40000000000003" height="216" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="361.70000000000005" y1="70" x2="800.1000000000001" y2="70" stroke="#000" stroke-width="1.5"/>
+<line x1="361.70000000000005" y1="118" x2="800.1000000000001" y2="118" stroke="#000" stroke-width="1.5"/>
+<text x="580.9000000000001" y="60" text-anchor="middle" font-weight="bold" font-size="14">Transporte</text>
+<text x="371.70000000000005" y="88" font-size="12">- modelo: String</text>
+<text x="371.70000000000005" y="106" font-size="12">- capacidadePassageiros: int</text>
+<text x="371.70000000000005" y="136" font-size="12">+ Transporte(modelo: String, capacidadePassageiros: int)</text>
+<text x="371.70000000000005" y="154" font-size="12">+ getModelo(): String</text>
+<text x="371.70000000000005" y="172" font-size="12">+ setModelo(modelo: String): void</text>
+<text x="371.70000000000005" y="190" font-size="12">+ getCapacidadePassageiros(): int</text>
+<text x="371.70000000000005" y="208" font-size="12">+ setCapacidadePassageiros(cap: int): void</text>
+<text x="371.70000000000005" y="226" font-size="12">+ mover(): void</text>
+<text x="371.70000000000005" y="244" font-size="12">+ exibirInformacoes(): void</text>
+<rect x="30.0" y="346" width="527.2" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="376" x2="557.2" y2="376" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="406" x2="557.2" y2="406" stroke="#000" stroke-width="1.5"/>
+<text x="293.6" y="366" text-anchor="middle" font-weight="bold" font-size="14">Onibus</text>
+<text x="40.0" y="394" font-size="12">- tarifa: double</text>
+<text x="40.0" y="424" font-size="12">+ Onibus(modelo: String, capacidadePassageiros: int, tarifa: double)</text>
+<text x="40.0" y="442" font-size="12">+ getTarifa(): double</text>
+<text x="40.0" y="460" font-size="12">+ setTarifa(tarifa: double): void</text>
+<text x="40.0" y="478" font-size="12">+ mover(): void</text>
+<text x="40.0" y="496" font-size="12">+ exibirInformacoes(): void</text>
+<rect x="597.2" y="346" width="534.6" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="597.2" y1="376" x2="1131.8000000000002" y2="376" stroke="#000" stroke-width="1.5"/>
+<line x1="597.2" y1="406" x2="1131.8000000000002" y2="406" stroke="#000" stroke-width="1.5"/>
+<text x="864.5" y="366" text-anchor="middle" font-weight="bold" font-size="14">Bicicleta</text>
+<text x="607.2" y="394" font-size="12">- tipo: String</text>
+<text x="607.2" y="424" font-size="12">+ Bicicleta(modelo: String, capacidadePassageiros: int, tipo: String)</text>
+<text x="607.2" y="442" font-size="12">+ getTipo(): String</text>
+<text x="607.2" y="460" font-size="12">+ setTipo(tipo: String): void</text>
+<text x="607.2" y="478" font-size="12">+ mover(): void</text>
+<text x="607.2" y="496" font-size="12">+ exibirInformacoes(): void</text>
+<text x="30" y="530" font-size="11">Visibilidade: + público | - privado | # protegido. Seta com triângulo vazado = herança (extends).</text>
+</svg>

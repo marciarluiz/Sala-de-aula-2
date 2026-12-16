@@ -1,0 +1,42 @@
+@startuml
+class Usuario {
+  - nome : String
+  - email : String
+  + Usuario(nome : String, email : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getEmail() : String
+  + setEmail(email : String) : void
+  + exibir() : void
+}
+
+class Produto {
+  - nome : String
+  - preco : double
+  + Produto(nome : String, preco : double)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getPreco() : double
+  + setPreco(preco : double) : void
+  + exibir() : void
+}
+
+class Pedido {
+  - numero : int
+  - total : double
+  - cliente : Usuario
+  - produto : Produto
+  + Pedido(numero : int, cliente : Usuario, produto : Produto)
+  + getNumero() : int
+  + setNumero(numero : int) : void
+  + getTotal() : double
+  + getCliente() : Usuario
+  + setCliente(cliente : Usuario) : void
+  + getProduto() : Produto
+  + setProduto(produto : Produto) : void
+  + exibir() : void
+}
+
+Pedido "1" --> "1" Usuario : feito por
+Pedido "1" --> "1" Produto : contem
+@enduml

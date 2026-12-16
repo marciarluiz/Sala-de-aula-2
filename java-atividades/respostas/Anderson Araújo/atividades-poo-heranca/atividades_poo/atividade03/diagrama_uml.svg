@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1185" height="592" viewBox="0 0 1185 592" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="592" y="30" text-anchor="middle" font-size="15" font-weight="bold" font-family="'DejaVu Sans', Arial, sans-serif" fill="#0f172a">Atividade 3 — Sistema de Veículos</text>
+<polyline points="307.4,400.0 307.4,368.0 592.5,368.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="884.9,400.0 884.9,368.0 592.5,368.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<line x1="592.5" y1="336.0" x2="592.5" y2="368.0" stroke="#334155" stroke-width="1.5"/>
+<polygon points="592.5,320.0 583.5,336.0 601.5,336.0" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="390.4" y="60.0" width="404.2" height="260" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="390.4" y="60.0" width="404.2" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="592.5" y="79.0" text-anchor="middle" font-weight="bold" font-size="13">Veiculo</text>
+<text x="400.4" y="105.0" fill="#0f172a">- marca : String</text>
+<text x="400.4" y="123.0" fill="#0f172a">- modelo : String</text>
+<text x="400.4" y="141.0" fill="#0f172a">- ano : int</text>
+<line x1="390.4" y1="150.0" x2="794.6" y2="150.0" stroke="#334155" stroke-width="1.5"/>
+<text x="400.4" y="167.0" fill="#0f172a">+ Veiculo(marca : String, modelo : String, ano : int)</text>
+<text x="400.4" y="185.0" fill="#0f172a">+ ligar() : void</text>
+<text x="400.4" y="203.0" fill="#0f172a">+ exibirInformacoes() : void</text>
+<text x="400.4" y="221.0" fill="#0f172a">+ getMarca() : String</text>
+<text x="400.4" y="239.0" fill="#0f172a">+ getModelo() : String</text>
+<text x="400.4" y="257.0" fill="#0f172a">+ getAno() : int</text>
+<text x="400.4" y="275.0" fill="#0f172a">+ setMarca(marca : String) : void</text>
+<text x="400.4" y="293.0" fill="#0f172a">+ setModelo(modelo : String) : void</text>
+<text x="400.4" y="311.0" fill="#0f172a">+ setAno(ano : int) : void</text>
+<rect x="40.0" y="400.0" width="534.8" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="40.0" y="400.0" width="534.8" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="307.4" y="419.0" text-anchor="middle" font-weight="bold" font-size="13">Carro</text>
+<text x="50.0" y="445.0" fill="#0f172a">- numeroPortas : int</text>
+<line x1="40.0" y1="454.0" x2="574.8" y2="454.0" stroke="#334155" stroke-width="1.5"/>
+<text x="50.0" y="471.0" fill="#0f172a">+ Carro(marca : String, modelo : String, ano : int, numeroPortas : int)</text>
+<text x="50.0" y="489.0" fill="#0f172a">+ ligar() : void</text>
+<text x="50.0" y="507.0" fill="#0f172a">+ exibirInformacoes() : void</text>
+<text x="50.0" y="525.0" fill="#0f172a">+ getNumeroPortas() : int</text>
+<text x="50.0" y="543.0" fill="#0f172a">+ setNumeroPortas(numeroPortas : int) : void</text>
+<rect x="624.8" y="400.0" width="520.2" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="624.8" y="400.0" width="520.2" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="884.9" y="419.0" text-anchor="middle" font-weight="bold" font-size="13">Moto</text>
+<text x="634.8" y="445.0" fill="#0f172a">- cilindradas : int</text>
+<line x1="624.8" y1="454.0" x2="1145.0" y2="454.0" stroke="#334155" stroke-width="1.5"/>
+<text x="634.8" y="471.0" fill="#0f172a">+ Moto(marca : String, modelo : String, ano : int, cilindradas : int)</text>
+<text x="634.8" y="489.0" fill="#0f172a">+ ligar() : void</text>
+<text x="634.8" y="507.0" fill="#0f172a">+ exibirInformacoes() : void</text>
+<text x="634.8" y="525.0" fill="#0f172a">+ getCilindradas() : int</text>
+<text x="634.8" y="543.0" fill="#0f172a">+ setCilindradas(cilindradas : int) : void</text>
+</svg>

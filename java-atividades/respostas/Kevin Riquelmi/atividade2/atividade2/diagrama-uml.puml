@@ -1,0 +1,27 @@
+@startuml
+' Sistema de Animais
+
+    class Animal {
+        -String nome
+        -int idade
+        +Animal(String nome, int idade)
+        +getNome() String
+        +getIdade() int
+        +emitirSom() void
+        +exibirDados() void
+    }
+    class Cachorro {
+        -String raca
+        +Cachorro(String nome, int idade, String raca)
+        +emitirSom() void
+        +exibirDados() void
+    }
+    class Gato {
+        -String cor
+        +Gato(String nome, int idade, String cor)
+        +emitirSom() void
+        +exibirDados() void
+    }
+    Cachorro <|-- Animal
+    Gato <|-- Animal
+@enduml

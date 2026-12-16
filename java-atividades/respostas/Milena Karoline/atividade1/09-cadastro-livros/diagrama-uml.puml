@@ -1,0 +1,48 @@
+@startuml
+class Livro {
+  - titulo : String
+  - autor : Autor
+  - editora : Editora
+  - numeroPaginas : int
+  - aberto : boolean
+  + Livro(titulo : String, autor : Autor, editora : Editora, numeroPaginas : int)
+  + getTitulo() : String
+  + setTitulo(titulo : String) : void
+  + getAutor() : Autor
+  + setAutor(autor : Autor) : void
+  + getEditora() : Editora
+  + setEditora(editora : Editora) : void
+  + getNumeroPaginas() : int
+  + setNumeroPaginas(numeroPaginas : int) : void
+  + isAberto() : boolean
+  + abrirLivro() : void
+  + fecharLivro() : void
+  + mostrarDetalhes() : void
+  + toString() : String
+}
+
+class Autor {
+  - nome : String
+  - nacionalidade : String
+  + Autor(nome : String, nacionalidade : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getNacionalidade() : String
+  + setNacionalidade(nacionalidade : String) : void
+  + toString() : String
+}
+
+class Editora {
+  - nome : String
+  - cidade : String
+  + Editora(nome : String, cidade : String)
+  + getNome() : String
+  + setNome(nome : String) : void
+  + getCidade() : String
+  + setCidade(cidade : String) : void
+  + toString() : String
+}
+
+Livro "1" --> "1" Autor : escrito por
+Livro "1" --> "1" Editora : publicado por
+@enduml

@@ -1,0 +1,28 @@
+
+@startuml
+
+class Pagamento {
+    -valor: double
+    +Pagamento(valor: double)
+    +pagamento(): void
+    +provante(): void
+}
+
+class PagamentoPix {
+    -chavePix: String
+    +PagamentoPix(valor, chavePix)
+    +pagamento(): void
+    +provante(): void
+}
+
+class PagamentoCartao {
+    -numeroParcelas: int
+    +PagamentoCartao(valor, numeroParcelas)
+    +pagamento(): void
+    +provante(): void
+}
+
+Pagamento <|-- PagamentoPix
+Pagamento <|-- PagamentoCartao
+
+@enduml

@@ -1,0 +1,30 @@
+
+@startuml
+
+class Produto {
+  - nome: String
+  - preco: double
+  + Produto(nome: String, preco: double)
+  + calcularDesconto(): double
+  + exibirProduto(): void
+  + getPreco(): double
+}
+
+class ProdutoEletronico {
+  - garantiaMeses: int
+  + ProdutoEletronico(nome: String, preco: double, garantiaMeses: int)
+  + calcularDesconto(): double
+  + exibirProduto(): void
+}
+
+class ProdutoAlimenticio {
+  - dataValidade: String
+  + ProdutoAlimenticio(nome: String, preco: double, dataValidade: String)
+  + calcularDesconto(): double
+  + exibirProduto(): void
+}
+
+Produto <|-- ProdutoEletronico
+Produto <|-- ProdutoAlimenticio
+
+@enduml

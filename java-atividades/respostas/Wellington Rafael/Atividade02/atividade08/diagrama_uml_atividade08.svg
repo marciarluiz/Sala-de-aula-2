@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="504" viewBox="0 0 888 504" font-family="Consolas, Menlo, monospace">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline points="215.9,292 215.9,247 444.0,247 444.0,216" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="649.9000000000001,292 649.9000000000001,247 444.0,247 444.0,216" fill="none" stroke="#000" stroke-width="1.5"/>
+<polygon points="444.0,202 435.0,218 453.0,218" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="317.3" y="40" width="253.4" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="317.3" y1="70" x2="570.7" y2="70" stroke="#000" stroke-width="1.5"/>
+<line x1="317.3" y1="100" x2="570.7" y2="100" stroke="#000" stroke-width="1.5"/>
+<text x="444.0" y="60" text-anchor="middle" font-weight="bold" font-size="14">Pagamento</text>
+<text x="327.3" y="88" font-size="12">- valor: double</text>
+<text x="327.3" y="118" font-size="12">+ Pagamento(valor: double)</text>
+<text x="327.3" y="136" font-size="12">+ getValor(): double</text>
+<text x="327.3" y="154" font-size="12">+ setValor(valor: double): void</text>
+<text x="327.3" y="172" font-size="12">+ processarPagamento(): void</text>
+<text x="327.3" y="190" font-size="12">+ exibirComprovante(): void</text>
+<rect x="30.0" y="292" width="371.8" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="322" x2="401.8" y2="322" stroke="#000" stroke-width="1.5"/>
+<line x1="30.0" y1="352" x2="401.8" y2="352" stroke="#000" stroke-width="1.5"/>
+<text x="215.9" y="312" text-anchor="middle" font-weight="bold" font-size="14">PagamentoPix</text>
+<text x="40.0" y="340" font-size="12">- chavePix: String</text>
+<text x="40.0" y="370" font-size="12">+ PagamentoPix(valor: double, chavePix: String)</text>
+<text x="40.0" y="388" font-size="12">+ getChavePix(): String</text>
+<text x="40.0" y="406" font-size="12">+ setChavePix(chavePix: String): void</text>
+<text x="40.0" y="424" font-size="12">+ processarPagamento(): void</text>
+<text x="40.0" y="442" font-size="12">+ exibirComprovante(): void</text>
+<rect x="441.8" y="292" width="416.20000000000005" height="162" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="441.8" y1="322" x2="858.0" y2="322" stroke="#000" stroke-width="1.5"/>
+<line x1="441.8" y1="352" x2="858.0" y2="352" stroke="#000" stroke-width="1.5"/>
+<text x="649.9000000000001" y="312" text-anchor="middle" font-weight="bold" font-size="14">PagamentoCartao</text>
+<text x="451.8" y="340" font-size="12">- numeroParcelas: int</text>
+<text x="451.8" y="370" font-size="12">+ PagamentoCartao(valor: double, numeroParcelas: int)</text>
+<text x="451.8" y="388" font-size="12">+ getNumeroParcelas(): int</text>
+<text x="451.8" y="406" font-size="12">+ setNumeroParcelas(numeroParcelas: int): void</text>
+<text x="451.8" y="424" font-size="12">+ processarPagamento(): void</text>
+<text x="451.8" y="442" font-size="12">+ exibirComprovante(): void</text>
+<text x="30" y="476" font-size="11">Visibilidade: + público | - privado | # protegido. Seta com triângulo vazado = herança (extends).</text>
+</svg>

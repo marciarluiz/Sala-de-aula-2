@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="556" viewBox="0 0 888 556" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="444" y="30" text-anchor="middle" font-size="15" font-weight="bold" font-family="'DejaVu Sans', Arial, sans-serif" fill="#0f172a">Atividade 9 — Sistema de Dispositivos Eletrônicos</text>
+<polyline points="195.0,364.0 195.0,332.0 443.9,332.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="623.9,364.0 623.9,332.0 443.9,332.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<line x1="443.9" y1="300.0" x2="443.9" y2="332.0" stroke="#334155" stroke-width="1.5"/>
+<polygon points="443.9,284.0 434.9,300.0 452.9,300.0" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="303.4" y="60.0" width="281.0" height="224" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="303.4" y="60.0" width="281.0" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="443.9" y="79.0" text-anchor="middle" font-weight="bold" font-size="13">Dispositivo</text>
+<text x="313.4" y="105.0" fill="#0f172a">- marca : String</text>
+<text x="313.4" y="123.0" fill="#0f172a">- ligado : boolean</text>
+<line x1="303.4" y1="132.0" x2="584.4" y2="132.0" stroke="#334155" stroke-width="1.5"/>
+<text x="313.4" y="149.0" fill="#0f172a">+ Dispositivo(marca : String)</text>
+<text x="313.4" y="167.0" fill="#0f172a">+ ligar() : void</text>
+<text x="313.4" y="185.0" fill="#0f172a">+ desligar() : void</text>
+<text x="313.4" y="203.0" fill="#0f172a">+ exibirEstado() : void</text>
+<text x="313.4" y="221.0" fill="#0f172a">+ getMarca() : String</text>
+<text x="313.4" y="239.0" fill="#0f172a">+ isLigado() : boolean</text>
+<text x="313.4" y="257.0" fill="#0f172a">+ setMarca(marca : String) : void</text>
+<text x="313.4" y="275.0" fill="#0f172a"># setLigado(ligado : boolean) : void</text>
+<rect x="40.0" y="364.0" width="310.0" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="40.0" y="364.0" width="310.0" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="195.0" y="383.0" text-anchor="middle" font-weight="bold" font-size="13">Televisao</text>
+<text x="50.0" y="409.0" fill="#0f172a">- canal : int</text>
+<line x1="40.0" y1="418.0" x2="350.0" y2="418.0" stroke="#334155" stroke-width="1.5"/>
+<text x="50.0" y="435.0" fill="#0f172a">+ Televisao(marca : String, canal : int)</text>
+<text x="50.0" y="453.0" fill="#0f172a">+ ligar() : void</text>
+<text x="50.0" y="471.0" fill="#0f172a">+ exibirEstado() : void</text>
+<text x="50.0" y="489.0" fill="#0f172a">+ getCanal() : int</text>
+<text x="50.0" y="507.0" fill="#0f172a">+ setCanal(canal : int) : void</text>
+<rect x="400.0" y="364.0" width="447.8" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="400.0" y="364.0" width="447.8" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="623.9" y="383.0" text-anchor="middle" font-weight="bold" font-size="13">Computador</text>
+<text x="410.0" y="409.0" fill="#0f172a">- sistemaOperacional : String</text>
+<line x1="400.0" y1="418.0" x2="847.8" y2="418.0" stroke="#334155" stroke-width="1.5"/>
+<text x="410.0" y="435.0" fill="#0f172a">+ Computador(marca : String, sistemaOperacional : String)</text>
+<text x="410.0" y="453.0" fill="#0f172a">+ ligar() : void</text>
+<text x="410.0" y="471.0" fill="#0f172a">+ exibirEstado() : void</text>
+<text x="410.0" y="489.0" fill="#0f172a">+ getSistemaOperacional() : String</text>
+<text x="410.0" y="507.0" fill="#0f172a">+ setSistemaOperacional(sistemaOperacional : String) : void</text>
+</svg>
