@@ -1,0 +1,31 @@
+classDiagram
+    direction TB
+    class MaterialBiblioteca {
+        -titulo : String
+        -anoPublicacao : int
+        +MaterialBiblioteca(String titulo, int anoPublicacao)
+        +getTitulo() String
+        +setTitulo(String titulo) void
+        +getAnoPublicacao() int
+        +setAnoPublicacao(int anoPublicacao) void
+        +exibirInformacoes() void
+        +calcularPrazoEmprestimo() int
+    }
+    class Livro {
+        -autor : String
+        +Livro(String titulo, int anoPublicacao, String autor)
+        +getAutor() String
+        +setAutor(String autor) void
+        +exibirInformacoes() void
+        +calcularPrazoEmprestimo() int
+    }
+    class Revista {
+        -edicao : int
+        +Revista(String titulo, int anoPublicacao, int edicao)
+        +getEdicao() int
+        +setEdicao(int edicao) void
+        +exibirInformacoes() void
+        +calcularPrazoEmprestimo() int
+    }
+    MaterialBiblioteca <|-- Livro
+    MaterialBiblioteca <|-- Revista
