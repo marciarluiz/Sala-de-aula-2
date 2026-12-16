@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1326" height="550" viewBox="0 0 1326 550" font-family="Consolas, Menlo, monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="tri" markerWidth="16" markerHeight="14" refX="15" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L15,7 L1,13 Z" fill="#fff" stroke="#222" stroke-width="1.5"/></marker></defs>
+<polyline points="327.6,350.0 327.6,305.0 662.8,305.0 662.8,260.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<polyline points="985.4,350.0 985.4,305.0 662.8,305.0 662.8,260.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#tri)"/>
+<rect x="491.2" y="30.0" width="343.2" height="230.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="662.8" y="52.0" text-anchor="middle" font-weight="bold" font-size="14">Produto</text>
+<line x1="491.2" y1="64.0" x2="834.4" y2="64.0" stroke="#222"/>
+<text x="501.2" y="79.0">- nome: String</text>
+<text x="501.2" y="99.0">- preco: double</text>
+<line x1="491.2" y1="112.0" x2="834.4" y2="112.0" stroke="#222"/>
+<text x="501.2" y="127.0">+ Produto(nome: String, preco: double)</text>
+<text x="501.2" y="147.0">+ getNome(): String</text>
+<text x="501.2" y="167.0">+ setNome(nome: String): void</text>
+<text x="501.2" y="187.0">+ getPreco(): double</text>
+<text x="501.2" y="207.0">+ setPreco(preco: double): void</text>
+<text x="501.2" y="227.0">+ calcularDesconto(): double</text>
+<text x="501.2" y="247.0">+ exibirInformacoes(): void</text>
+<rect x="30.0" y="350.0" width="595.2" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="327.6" y="372.0" text-anchor="middle" font-weight="bold" font-size="14">ProdutoEletronico</text>
+<line x1="30.0" y1="384.0" x2="625.2" y2="384.0" stroke="#222"/>
+<text x="40.0" y="399.0">- garantiaMeses: int</text>
+<line x1="30.0" y1="412.0" x2="625.2" y2="412.0" stroke="#222"/>
+<text x="40.0" y="427.0">+ ProdutoEletronico(nome: String, preco: double, garantiaMeses: int)</text>
+<text x="40.0" y="447.0">+ getGarantiaMeses(): int</text>
+<text x="40.0" y="467.0">+ setGarantiaMeses(garantiaMeses: int): void</text>
+<text x="40.0" y="487.0">+ calcularDesconto(): double</text>
+<text x="40.0" y="507.0">+ exibirInformacoes(): void</text>
+<rect x="675.2" y="350.0" width="620.4" height="170.0" fill="#fffbe6" stroke="#222" stroke-width="1.5"/>
+<text x="985.4" y="372.0" text-anchor="middle" font-weight="bold" font-size="14">ProdutoAlimenticio</text>
+<line x1="675.2" y1="384.0" x2="1295.6" y2="384.0" stroke="#222"/>
+<text x="685.2" y="399.0">- dataValidade: String</text>
+<line x1="675.2" y1="412.0" x2="1295.6" y2="412.0" stroke="#222"/>
+<text x="685.2" y="427.0">+ ProdutoAlimenticio(nome: String, preco: double, dataValidade: String)</text>
+<text x="685.2" y="447.0">+ getDataValidade(): String</text>
+<text x="685.2" y="467.0">+ setDataValidade(dataValidade: String): void</text>
+<text x="685.2" y="487.0">+ calcularDesconto(): double</text>
+<text x="685.2" y="507.0">+ exibirInformacoes(): void</text>
+</svg>
