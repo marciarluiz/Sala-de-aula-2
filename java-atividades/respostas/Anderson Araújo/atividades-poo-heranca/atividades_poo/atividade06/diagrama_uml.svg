@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="706" height="462" viewBox="0 0 706 462" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="353" y="30" text-anchor="middle" font-size="15" font-weight="bold" font-family="'DejaVu Sans', Arial, sans-serif" fill="#0f172a">Atividade 6 — Sistema de Formas Geométricas</text>
+<polyline points="162.4,234.0 162.4,202.0 353.2,202.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="500.6,234.0 500.6,202.0 353.2,202.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<line x1="353.2" y1="170.0" x2="353.2" y2="202.0" stroke="#334155" stroke-width="1.5"/>
+<polygon points="353.2,154.0 344.2,170.0 362.2,170.0" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="249.0" y="60.0" width="208.5" height="94" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="249.0" y="60.0" width="208.5" height="42" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="353.2" y="76.0" text-anchor="middle" font-size="11">«abstract»</text>
+<text x="353.2" y="93.0" text-anchor="middle" font-weight="bold" font-size="13" font-style="italic">FormaGeometrica</text>
+<line x1="249.0" y1="110.0" x2="457.5" y2="110.0" stroke="#334155" stroke-width="1.5"/>
+<text x="259.0" y="127.0" fill="#0f172a" font-style="italic">+ calcularArea() : double</text>
+<text x="259.0" y="145.0" fill="#0f172a">+ exibirResultado() : void</text>
+<rect x="40.0" y="234.0" width="244.8" height="134" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="40.0" y="234.0" width="244.8" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="162.4" y="253.0" text-anchor="middle" font-weight="bold" font-size="13">Circulo</text>
+<text x="50.0" y="279.0" fill="#0f172a">- raio : double</text>
+<line x1="40.0" y1="288.0" x2="284.8" y2="288.0" stroke="#334155" stroke-width="1.5"/>
+<text x="50.0" y="305.0" fill="#0f172a">+ Circulo(raio : double)</text>
+<text x="50.0" y="323.0" fill="#0f172a">+ calcularArea() : double</text>
+<text x="50.0" y="341.0" fill="#0f172a">+ getRaio() : double</text>
+<text x="50.0" y="359.0" fill="#0f172a">+ setRaio(raio : double) : void</text>
+<rect x="334.8" y="234.0" width="331.8" height="188" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="334.8" y="234.0" width="331.8" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="500.6" y="253.0" text-anchor="middle" font-weight="bold" font-size="13">Retangulo</text>
+<text x="344.8" y="279.0" fill="#0f172a">- base : double</text>
+<text x="344.8" y="297.0" fill="#0f172a">- altura : double</text>
+<line x1="334.8" y1="306.0" x2="666.5" y2="306.0" stroke="#334155" stroke-width="1.5"/>
+<text x="344.8" y="323.0" fill="#0f172a">+ Retangulo(base : double, altura : double)</text>
+<text x="344.8" y="341.0" fill="#0f172a">+ calcularArea() : double</text>
+<text x="344.8" y="359.0" fill="#0f172a">+ getBase() : double</text>
+<text x="344.8" y="377.0" fill="#0f172a">+ getAltura() : double</text>
+<text x="344.8" y="395.0" fill="#0f172a">+ setBase(base : double) : void</text>
+<text x="344.8" y="413.0" fill="#0f172a">+ setAltura(altura : double) : void</text>
+</svg>

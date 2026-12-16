@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1207" height="556" viewBox="0 0 1207 556" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="603" y="30" text-anchor="middle" font-size="15" font-weight="bold" font-family="'DejaVu Sans', Arial, sans-serif" fill="#0f172a">Atividade 5 — Sistema Bancário</text>
+<polyline points="300.1,364.0 300.1,332.0 603.4,332.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="888.5,364.0 888.5,332.0 603.4,332.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<line x1="603.4" y1="300.0" x2="603.4" y2="332.0" stroke="#334155" stroke-width="1.5"/>
+<polygon points="603.4,284.0 594.4,300.0 612.4,300.0" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="415.8" y="60.0" width="375.2" height="224" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="415.8" y="60.0" width="375.2" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="603.4" y="79.0" text-anchor="middle" font-weight="bold" font-size="13">ContaBancaria</text>
+<text x="425.8" y="105.0" fill="#0f172a">- titular : String</text>
+<text x="425.8" y="123.0" fill="#0f172a">- saldo : double</text>
+<line x1="415.8" y1="132.0" x2="791.0" y2="132.0" stroke="#334155" stroke-width="1.5"/>
+<text x="425.8" y="149.0" fill="#0f172a">+ ContaBancaria(titular : String, saldo : double)</text>
+<text x="425.8" y="167.0" fill="#0f172a">+ depositar(valor : double) : void</text>
+<text x="425.8" y="185.0" fill="#0f172a">+ sacar(valor : double) : void</text>
+<text x="425.8" y="203.0" fill="#0f172a">+ exibirSaldo() : void</text>
+<text x="425.8" y="221.0" fill="#0f172a">+ getTitular() : String</text>
+<text x="425.8" y="239.0" fill="#0f172a">+ getSaldo() : double</text>
+<text x="425.8" y="257.0" fill="#0f172a">+ setTitular(titular : String) : void</text>
+<text x="425.8" y="275.0" fill="#0f172a"># setSaldo(saldo : double) : void</text>
+<rect x="40.0" y="364.0" width="520.2" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="40.0" y="364.0" width="520.2" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="300.1" y="383.0" text-anchor="middle" font-weight="bold" font-size="13">ContaCorrente</text>
+<text x="50.0" y="409.0" fill="#0f172a">- taxaSaque : double</text>
+<line x1="40.0" y1="418.0" x2="560.2" y2="418.0" stroke="#334155" stroke-width="1.5"/>
+<text x="50.0" y="435.0" fill="#0f172a">+ ContaCorrente(titular : String, saldo : double, taxaSaque : double)</text>
+<text x="50.0" y="453.0" fill="#0f172a">+ sacar(valor : double) : void</text>
+<text x="50.0" y="471.0" fill="#0f172a">+ exibirSaldo() : void</text>
+<text x="50.0" y="489.0" fill="#0f172a">+ getTaxaSaque() : double</text>
+<text x="50.0" y="507.0" fill="#0f172a">+ setTaxaSaque(taxaSaque : double) : void</text>
+<rect x="610.2" y="364.0" width="556.5" height="152" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="610.2" y="364.0" width="556.5" height="28" fill="#e0e7ff" stroke="#334155" stroke-width="1.5"/>
+<text x="888.5" y="383.0" text-anchor="middle" font-weight="bold" font-size="13">ContaPoupanca</text>
+<text x="620.2" y="409.0" fill="#0f172a">- taxaRendimento : double</text>
+<line x1="610.2" y1="418.0" x2="1166.8" y2="418.0" stroke="#334155" stroke-width="1.5"/>
+<text x="620.2" y="435.0" fill="#0f172a">+ ContaPoupanca(titular : String, saldo : double, taxaRendimento : double)</text>
+<text x="620.2" y="453.0" fill="#0f172a">+ sacar(valor : double) : void</text>
+<text x="620.2" y="471.0" fill="#0f172a">+ exibirSaldo() : void</text>
+<text x="620.2" y="489.0" fill="#0f172a">+ getTaxaRendimento() : double</text>
+<text x="620.2" y="507.0" fill="#0f172a">+ setTaxaRendimento(taxaRendimento : double) : void</text>
+</svg>
