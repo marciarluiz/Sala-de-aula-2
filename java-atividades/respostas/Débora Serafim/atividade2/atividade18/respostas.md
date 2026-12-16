@@ -1,0 +1,5 @@
+Atividade 18 — Estilo VUNESP — 2024
+Em um sistema de biblioteca, uma classe Usuario está relacionada à classe Emprestimo. Um usuário pode realizar vários empréstimos, enquanto cada empréstimo pertence a um único usuário. Em um diagrama de classes UML, a multiplicidade mais adequada para esse relacionamento, considerando que um usuário pode não ter realizado nenhum empréstimo, é: a) 1 para 0..*. b) 1 para 1. c) 0..1 para 0..1. d) * para *, obrigatoriamente. e) 1 para 1..1, exclusivamente.
+
+ A) 1 para 0..
+Porque um usuário pode realizar nenhum, um ou vários empréstimos, enquanto cada empréstimo pertence a apenas um usuário. Na UML, o `1` representa um único usuário e o `0..*` significa que ele pode ter zero ou vários empréstimos. Ou seja, o usuário não precisa ter feito um empréstimo para existir no sistema.
