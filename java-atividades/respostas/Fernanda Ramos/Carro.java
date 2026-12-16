@@ -1,32 +1,20 @@
-public class Carro {
-     String modelo;
-    String marca;
-    int ano;
-    boolean ligado = false;
+public class Carro extends Veiculo{
+    private int numeroDePortas;
 
-    public void ligar() {
-        if (ligado) {
-            System.out.println(modelo + " já está ligado.");
-        } else {
-            ligado = true;
-            System.out.println(modelo + " foi ligado.");
-        }
+    public Carro(String marca, String modelo, int ano, int numeroDePortas){
+
+        super(marca,modelo,ano);
+        this.numeroDePortas = numeroDePortas;
     }
 
-    public void desligar() {
-        if (ligado) {
-            ligado = false;
-            System.out.println(modelo + " foi desligado.");
-        } else {
-            System.out.println(modelo + " já está desligado.");
-        }
+    @Override 
+    public void ligar(){
+        System.out.println("Carro ligado!");
     }
 
-    public void exibirInformacoes() {
-        System.out.println("Modelo: " + modelo);
-        System.out.println("Marca: " + marca);
-        System.out.println("Ano: " + ano);
-        System.out.println("Status: " + (ligado ? "Ligado" : "Desligado"));
-        System.out.println("----------------------------");
+    @Override 
+    public void exibirInformacoes(){
+        super.exibirInformacoes();
+        System.out.println("Numero de Portas : " + numeroDePortas);
     }
 }

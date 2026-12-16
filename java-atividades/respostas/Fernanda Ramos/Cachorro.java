@@ -1,21 +1,24 @@
-public class Cachorro {
-    
-    String nome;
-    String raca;
-    int idade;
+public class Cachorro extends Animal{
+    private String raca;
+    private String cor;
 
-    public void latir() {
-        System.out.println(nome + " está latindo.");
+
+    public Cachorro(String nome, int idade, String raca, String cor){
+        super(nome, idade);
+        this.raca = raca;
+        this.cor = cor;
     }
 
-    public void brincar() {
-        System.out.println(nome + " está brincando.");
+    @Override 
+    public void emitirSom(){
+        System.out.println("Au Au!");
     }
 
-    public void exibirDados() {
-        System.out.println("Nome: " + nome);
-        System.out.println("Raça: " + raca);
-        System.out.println("Idade: " + idade + " anos");
-        System.out.println("----------------------------");
+    @Override 
+    public void exibirDados(){
+        super.exibirDados();
+        System.out.println("Raça : "+ raca);
+        System.out.println("Cor : "+ cor);
     }
+
 }

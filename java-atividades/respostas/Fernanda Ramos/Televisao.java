@@ -1,33 +1,42 @@
-public class Televisao {
+public class Televisao extends Dispositivo{
+    
+    private int canal;
 
-    String marca;
-    int volume;
-    int canal;
+    public Televisao(String marca, boolean ligado, int canal){
+        super(marca,ligado);
+        this.canal = canal;
+    }
 
-    public void aumentarVolume() {
-        if (volume < 100) {
-            volume++;
-        } else {
-            System.out.println("Volume máximo atingido.");
+    @Override 
+    public void ligar(){
+        boolean ligado = getLigado();
+        if(ligado){
+            System.out.println("a televisão já estava ligada!");
+        }else{
+            setLigado(true);
+            System.out.println("Televisão ligada no canal informado");
+        } 
+    }
+
+    @Override 
+    public void desligar(){
+        boolean ligado = getLigado();
+        if(!ligado){
+            System.out.println("a televisão já estava desligada!");
+        }else{
+            setLigado(false);
+            System.out.println("Televisão foi desligada!");
+        } 
+    }
+    
+    @Override 
+    public void exibirEstado(){
+        boolean ligado = getLigado();
+        if(ligado){
+            System.out.println("a televisão já estava ligada! no canal : " + canal);
+        }else{
+            System.out.println("a televisão esta desligada!");
         }
     }
 
-    public void diminuirVolume() {
-        if (volume > 0) {
-            volume--;
-        } else {
-            System.out.println("Volume mínimo atingido.");
-        }
-    }
-
-    public void mudarCanal(int novoCanal) {
-        canal = novoCanal;
-    }
-
-    public void exibirInformacoes() {
-        System.out.println("Marca: " + marca);
-        System.out.println("Volume: " + volume);
-        System.out.println("Canal: " + canal);
-        System.out.println("----------------------------");
-    }
 }

@@ -1,21 +1,19 @@
-public class Livro {
-
-    String titulo;
-    String autor;
-    int numeroPaginas;
-
-    public void abrirLivro() {
-        System.out.println("O livro " + titulo + " foi aberto.");
+public class Livro extends MaterialBiblioteca{
+    private String autor;
+    
+    public Livro(String titulo,int anoPublicacao,String autor){
+        super(titulo,anoPublicacao);
+        this.autor = autor;
     }
 
-    public void fecharLivro() {
-        System.out.println("O livro " + titulo + " foi fechado.");
+    @Override
+    public void exibirInformacoes(){
+        super.exibirInformacoes();
+        System.out.println("Autor : "+ autor);
     }
 
-    public void mostrarDetalhes() {
-        System.out.println("Título: " + titulo);
-        System.out.println("Autor: " + autor);
-        System.out.println("Número de páginas: " + numeroPaginas);
-        System.out.println("----------------------------");
+    @Override
+    public void calcularPrazoDeEmprestimo(){
+        System.out.println("O livro pode ser emprestado por 14 dias");
     }
 }
