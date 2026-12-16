@@ -1,0 +1,48 @@
+
+public class Produto {
+    String nome;
+    double preco;
+    int quantidade;
+
+    void adicionarEstoque(int quantidade) {
+        if (quantidade > 0) {
+            this.quantidade += quantidade;
+        }
+    }
+
+    void retirarEstoque(int quantidade) {
+        if (quantidade > 0 && quantidade <= this.quantidade) {
+            this.quantidade -= quantidade;
+        } else {
+            System.out.println("Quantidade inválida!");
+        }
+    }
+
+    void mostrarEstoque() {
+        System.out.println("Produto: " + nome);
+        System.out.println("Preço: " + preco);
+        System.out.println("Estoque: " + quantidade);
+    }
+
+    public static void main(String[] args) {
+        Produto p1 = new Produto();
+        Produto p2 = new Produto();
+
+        p1.nome = "Arroz";
+        p1.preco = 25;
+        p1.quantidade = 10;
+
+        p2.nome = "Feijão";
+        p2.preco = 8;
+        p2.quantidade = 15;
+
+        p1.adicionarEstoque(5);
+        p1.retirarEstoque(3);
+
+        p2.adicionarEstoque(10);
+        p2.retirarEstoque(2);
+
+        p1.mostrarEstoque();
+        p2.mostrarEstoque();
+    }
+}

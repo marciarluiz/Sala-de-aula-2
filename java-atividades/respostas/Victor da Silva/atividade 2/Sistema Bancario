@@ -1,0 +1,81 @@
+
+class ContaBancaria {
+    private String titular;
+    private double saldo;
+
+    public ContaBancaria(String titular, double saldo) {
+        this.titular = titular;
+        this.saldo = saldo;
+    }
+
+    public void depositar(double valor) {
+        if (valor > 0) {
+            saldo += valor;
+        }
+    }
+
+    public void sacar(double valor) {
+        if (valor > 0 && valor <= saldo) {
+            saldo -= valor;
+        }
+    }
+
+    protected double getSaldo() {
+        return saldo;
+    }
+
+    protected void atualizarSaldo(double valor) {
+        saldo = valor;
+    }
+
+    public void exibirSaldo() {
+        System.out.println(titular + " - Saldo: R$ " + saldo);
+    }
+}
+
+class ContaCorrente extends ContaBancaria {
+    private double taxaSaque;
+
+    public ContaCorrente(String titular, double saldo, double taxaSaque) {
+        super(titular, saldo);
+        this.taxaSaque = taxaSaque;
+    }
+
+    @Override
+    public void sacar(double valor) {
+        if (valor > 0 && valor + taxaSaque <= getSaldo()) {
+            atualizarSaldo(getSaldo() - valor - taxaSaque);
+        } else {
+            System.out.println("Saque não permitido!");
+        }
+    }
+}
+
+class ContaPoupanca extends ContaBancaria {
+    private double taxaRendimento;
+
+    public ContaPoupanca(String titular, double saldo, double taxaRendimento) {
+        super(titular, saldo);
+        this.taxaRendimento = taxaRendimento;
+    }
+
+    @Override
+    public void sacar(double valor) {
+        super.sacar(valor);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        ContaCorrente cc = new ContaCorrente("João", 1000, 5);
+        ContaPoupanca cp = new ContaPoupanca("Maria", 1000, 0.05);
+
+        cc.depositar(200);
+        cc.sacar(100);
+        cc.exibirSaldo();
+
+        cp.depositar(300);
+        cp.sacar(100);
+        cp.exibirSaldo();
+    }
+}

@@ -1,0 +1,10 @@
+       Funcionario
+       - nome
+       - salario
+       + calcularSalario()
+       + exibirDados()
+          △
+         / \
+        /   \
+   Gerente  Vendedor
+   - bonus  - comissao

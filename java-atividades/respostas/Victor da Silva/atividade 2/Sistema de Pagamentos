@@ -1,0 +1,69 @@
+
+class Pagamento {
+    private double valor;
+
+    public Pagamento(double valor) {
+        this.valor = valor;
+    }
+
+    public void processarPagamento() {
+        System.out.println("Processando pagamento");
+    }
+
+    public void exibirComprovante() {
+        System.out.println("Valor: R$ " + valor);
+    }
+}
+
+class PagamentoPix extends Pagamento {
+    private String chavePix;
+
+    public PagamentoPix(double valor, String chavePix) {
+        super(valor);
+        this.chavePix = chavePix;
+    }
+
+    @Override
+    public void processarPagamento() {
+        System.out.println("Pagamento via Pix realizado");
+    }
+
+    @Override
+    public void exibirComprovante() {
+        super.exibirComprovante();
+        System.out.println("Chave Pix: " + chavePix);
+    }
+}
+
+class PagamentoCartao extends Pagamento {
+    private int numeroParcelas;
+
+    public PagamentoCartao(double valor, int numeroParcelas) {
+        super(valor);
+        this.numeroParcelas = numeroParcelas;
+    }
+
+    @Override
+    public void processarPagamento() {
+        System.out.println("Pagamento via cartão realizado");
+    }
+
+    @Override
+    public void exibirComprovante() {
+        super.exibirComprovante();
+        System.out.println("Parcelas: " + numeroParcelas);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        PagamentoPix pix = new PagamentoPix(100, "123456789");
+        PagamentoCartao cartao = new PagamentoCartao(200, 2);
+
+        pix.processarPagamento();
+        pix.exibirComprovante();
+
+        cartao.processarPagamento();
+        cartao.exibirComprovante();
+    }
+}

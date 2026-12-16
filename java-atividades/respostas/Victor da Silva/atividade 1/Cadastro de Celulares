@@ -1,0 +1,39 @@
+
+public class Celular {
+    String marca;
+    String modelo;
+    int bateria;
+
+    void ligar() {
+        System.out.println("Celular ligado!");
+    }
+
+    void carregarBateria() {
+        bateria = 100;
+        System.out.println("Bateria carregada!");
+    }
+
+    void exibirInformacoes() {
+        System.out.println(marca + " " + modelo);
+        System.out.println("Bateria: " + bateria + "%");
+    }
+
+    public static void main(String[] args) {
+        Celular c1 = new Celular();
+        Celular c2 = new Celular();
+
+        c1.marca = "Samsung";
+        c1.modelo = "A15";
+        c1.bateria = 30;
+
+        c2.marca = "Motorola";
+        c2.modelo = "G84";
+        c2.bateria = 50;
+
+        c1.carregarBateria();
+        c2.carregarBateria();
+
+        c1.exibirInformacoes();
+        c2.exibirInformacoes();
+    }
+}

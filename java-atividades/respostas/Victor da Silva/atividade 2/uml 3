@@ -1,0 +1,12 @@
+       Veiculo
+       - marca
+       - modelo
+       - ano
+       + ligar()
+       + exibirInformacoes()
+          △
+         / \
+        /   \
+     Carro   Moto
+     - numeroPortas
+             - cilindradas

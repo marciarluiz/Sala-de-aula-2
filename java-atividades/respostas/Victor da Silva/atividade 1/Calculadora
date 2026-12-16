@@ -1,0 +1,32 @@
+
+public class Calculadora {
+
+    double somar(double a, double b) {
+        return a + b;
+    }
+
+    double subtrair(double a, double b) {
+        return a - b;
+    }
+
+    double multiplicar(double a, double b) {
+        return a * b;
+    }
+
+    double dividir(double a, double b) {
+        if (b == 0) {
+            System.out.println("Não é possível dividir por zero!");
+            return 0;
+        }
+        return a / b;
+    }
+
+    public static void main(String[] args) {
+        Calculadora c = new Calculadora();
+
+        System.out.println(c.somar(10, 5));
+        System.out.println(c.subtrair(10, 5));
+        System.out.println(c.multiplicar(10, 5));
+        System.out.println(c.dividir(10, 5));
+    }
+}

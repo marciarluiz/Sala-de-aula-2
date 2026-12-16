@@ -1,0 +1,53 @@
+
+public class Livro {
+    String titulo;
+    String autor;
+    int numeroPaginas;
+    boolean aberto = false;
+
+    void abrirLivro() {
+        aberto = true;
+        System.out.println("Livro aberto!");
+    }
+
+    void fecharLivro() {
+        aberto = false;
+        System.out.println("Livro fechado!");
+    }
+
+    void mostrarDetalhes() {
+        System.out.println("Título: " + titulo);
+        System.out.println("Autor: " + autor);
+        System.out.println("Páginas: " + numeroPaginas);
+    }
+
+    public static void main(String[] args) {
+        Livro l1 = new Livro();
+        Livro l2 = new Livro();
+        Livro l3 = new Livro();
+
+        l1.titulo = "Dom Casmurro";
+        l1.autor = "Machado de Assis";
+        l1.numeroPaginas = 256;
+
+        l2.titulo = "O Pequeno Príncipe";
+        l2.autor = "Antoine de Saint-Exupéry";
+        l2.numeroPaginas = 96;
+
+        l3.titulo = "Harry Potter";
+        l3.autor = "J.K. Rowling";
+        l3.numeroPaginas = 300;
+
+        l1.abrirLivro();
+        l1.mostrarDetalhes();
+        l1.fecharLivro();
+
+        l2.abrirLivro();
+        l2.mostrarDetalhes();
+        l2.fecharLivro();
+
+        l3.abrirLivro();
+        l3.mostrarDetalhes();
+        l3.fecharLivro();
+    }
+}

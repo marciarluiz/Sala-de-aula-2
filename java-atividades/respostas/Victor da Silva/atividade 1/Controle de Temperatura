@@ -1,0 +1,49 @@
+
+public class ArCondicionado {
+    String marca;
+    int temperatura;
+    boolean ligado = false;
+
+    void ligar() {
+        ligado = true;
+        System.out.println("Ar-condicionado ligado!");
+    }
+
+    void desligar() {
+        ligado = false;
+        System.out.println("Ar-condicionado desligado!");
+    }
+
+    void aumentarTemperatura() {
+        if (temperatura < 30) {
+            temperatura++;
+        }
+    }
+
+    void diminuirTemperatura() {
+        if (temperatura > 16) {
+            temperatura--;
+        }
+    }
+
+    void mostrarEstado() {
+        System.out.println("Marca: " + marca);
+        System.out.println("Temperatura: " + temperatura + " graus");
+        System.out.println(ligado ? "Ligado" : "Desligado");
+    }
+
+    public static void main(String[] args) {
+        ArCondicionado ar = new ArCondicionado();
+
+        ar.marca = "LG";
+        ar.temperatura = 22;
+
+        ar.ligar();
+        ar.aumentarTemperatura();
+        ar.diminuirTemperatura();
+
+        ar.mostrarEstado();
+
+        ar.desligar();
+    }
+}

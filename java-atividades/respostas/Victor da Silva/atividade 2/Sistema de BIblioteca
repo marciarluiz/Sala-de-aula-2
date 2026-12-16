@@ -1,0 +1,75 @@
+
+class MaterialBiblioteca {
+    private String titulo;
+    private int anoPublicacao;
+
+    public MaterialBiblioteca(String titulo, int anoPublicacao) {
+        this.titulo = titulo;
+        this.anoPublicacao = anoPublicacao;
+    }
+
+    public int calcularPrazoEmprestimo() {
+        return 0;
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Título: " + titulo);
+        System.out.println("Ano: " + anoPublicacao);
+        System.out.println("Prazo: " + calcularPrazoEmprestimo() + " dias");
+    }
+}
+
+class Livro extends MaterialBiblioteca {
+    private String autor;
+
+    public Livro(String titulo, int ano, String autor) {
+        super(titulo, ano);
+        this.autor = autor;
+    }
+
+    @Override
+    public int calcularPrazoEmprestimo() {
+        return 14;
+    }
+
+    @Override
+    public void exibirInformacoes() {
+        super.exibirInformacoes();
+        System.out.println("Autor: " + autor);
+    }
+}
+
+class Revista extends MaterialBiblioteca {
+    private int edicao;
+
+    public Revista(String titulo, int ano, int edicao) {
+        super(titulo, ano);
+        this.edicao = edicao;
+    }
+
+    @Override
+    public int calcularPrazoEmprestimo() {
+        return 7;
+    }
+
+    @Override
+    public void exibirInformacoes() {
+        super.exibirInformacoes();
+        System.out.println("Edição: " + edicao);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Livro l1 = new Livro("Dom Casmurro", 1899, "Machado de Assis");
+        Livro l2 = new Livro("O Hobbit", 1937, "J.R.R. Tolkien");
+
+        Revista r1 = new Revista("Ciência Hoje", 2024, 10);
+        Revista r2 = new Revista("Superinteressante", 2025, 20);
+
+        l1.exibirInformacoes();
+        l2.exibirInformacoes();
+        r1.exibirInformacoes();
+        r2.exibirInformacoes();
+    }
+}

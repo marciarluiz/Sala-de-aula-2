@@ -1,0 +1,10 @@
+          Produto
+          - nome
+          - preco
+          + calcularDesconto()
+          + exibirProduto()
+             △
+            / \
+           /   \
+ProdutoEletronico  ProdutoAlimenticio
+- garantiaMeses    - dataValidade

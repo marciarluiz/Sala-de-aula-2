@@ -1,0 +1,10 @@
+    MaterialBiblioteca
+    - titulo
+    - anoPublicacao
+    + exibirInformacoes()
+    + calcularPrazoEmprestimo()
+           △
+          / \
+         /   \
+      Livro  Revista
+      - autor - edicao

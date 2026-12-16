@@ -1,0 +1,73 @@
+
+class Dispositivo {
+    private String marca;
+    private boolean ligado;
+
+    public Dispositivo(String marca) {
+        this.marca = marca;
+        this.ligado = false;
+    }
+
+    public void ligar() {
+        ligado = true;
+    }
+
+    public void desligar() {
+        ligado = false;
+        System.out.println("Dispositivo desligado!");
+    }
+
+    public void exibirEstado() {
+        System.out.println("Marca: " + marca);
+        System.out.println(ligado ? "Ligado" : "Desligado");
+    }
+
+    protected void definirLigado(boolean estado) {
+        ligado = estado;
+    }
+}
+
+class Televisao extends Dispositivo {
+    private int canal;
+
+    public Televisao(String marca, int canal) {
+        super(marca);
+        this.canal = canal;
+    }
+
+    @Override
+    public void ligar() {
+        definirLigado(true);
+        System.out.println("Televisão ligada no canal informado: " + canal);
+    }
+}
+
+class Computador extends Dispositivo {
+    private String sistemaOperacional;
+
+    public Computador(String marca, String sistemaOperacional) {
+        super(marca);
+        this.sistemaOperacional = sistemaOperacional;
+    }
+
+    @Override
+    public void ligar() {
+        definirLigado(true);
+        System.out.println("Computador iniciando o sistema operacional: " + sistemaOperacional);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Televisao tv = new Televisao("Samsung", 10);
+        Computador pc = new Computador("Dell", "Windows");
+
+        tv.ligar();
+        tv.exibirEstado();
+        tv.desligar();
+
+        pc.ligar();
+        pc.exibirEstado();
+        pc.desligar();
+    }
+}

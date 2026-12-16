@@ -1,0 +1,11 @@
+        Dispositivo
+        - marca
+        - ligado
+        + ligar()
+        + desligar()
+        + exibirEstado()
+           △
+          / \
+         /   \
+  Televisao  Computador
+  - canal    - sistemaOperacional
